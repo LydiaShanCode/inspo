@@ -1,0 +1,31 @@
+{
+  "id": "entry_1795891500000_alex-marin-portfolio",
+  "title": "Alex Marin portfolio (alex.mn)",
+  "type": "screenshot",
+  "images": [
+    "/uploads/alex-marin-portfolio.jpg"
+  ],
+  "sourceUrl": "https://www.alex.mn/",
+  "tags": [
+    "portfolio",
+    "spa",
+    "single-page",
+    "dark",
+    "monochrome",
+    "black",
+    "grotesque",
+    "oversized-type",
+    "monospace",
+    "micro-copy",
+    "swiss",
+    "editorial",
+    "sleek",
+    "text-scramble",
+    "framer"
+  ],
+  "category": "UI",
+  "note": "Portfolio SPA with a sleek designer vibe (Lydia's note). Alex Marin, London-based product and brand designer, founder and creative director of AX Studios. Near-black single-page scroll: an AX monogram top-left, a tiny centred nav (Home, Works, Archive, About) with per-letter animated labels, and a giant tight-tracked white grotesque 'Alex Marin' wordmark running edge to edge at the bottom of the hero. Small all-caps monospace micro-copy ('Designer with a focus on branding and digital product design\u2026', 'Based in London') and a bouncing down-arrow. Monochrome throughout, so the project thumbnails (SPRT, Thornbank, Viing, Quick Passport, aparte, Companies Behaving Badly) bring the only colour. Further down: About with a company, role and year table, Capabilities, client quotes. Thumbnail is a screenshot of the site.",
+  "capturedDate": "2026-11-28T13:45:00-05:00",
+  "createdAt": "2026-11-28T13:45:00-05:00",
+  "updatedAt": "2026-11-28T13:45:00-05:00"
+}
