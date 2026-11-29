@@ -1,0 +1,31 @@
+{
+  "id": "entry_1795909560000_noware-puff-ct",
+  "title": "Noware Puff: 3D CT-scan heatmap of the circuit board",
+  "type": "screenshot",
+  "images": [
+    "/uploads/noware-puff-ct.jpg"
+  ],
+  "videos": [
+    "/uploads/noware-puff-ct.mp4"
+  ],
+  "sourceUrl": "https://www.noware.nyc/puff?color=sapphire",
+  "tags": [
+    "3d",
+    "ct-scan",
+    "x-ray",
+    "heatmap",
+    "hardware",
+    "pcb",
+    "circuit-board",
+    "motion",
+    "dark",
+    "grid",
+    "product-page",
+    "lumafield"
+  ],
+  "category": "motion",
+  "note": "Cool 3D hardware heatmap motion (Lydia's note). From the '07 \u2014 Inside' step of the 'Making Puff' section on Noware's product page for Puff, a wearable 128 GB USB-C flash drive with a small OLED screen behind a resin gem ($179). Two looping CT-scan renders of the board, credited 'Scans courtesy of Lumafield', sit on a black grid: one orbits the board in a blue-to-orange density heatmap, and the other shows a flat scan slice. Thumbnail is a screenshot of that section. The clip is Lydia's own screen recording of it (6.6 s, no audio).",
+  "capturedDate": "2026-11-29T18:46:00-05:00",
+  "createdAt": "2026-11-29T18:46:00-05:00",
+  "updatedAt": "2026-11-29T18:46:00-05:00"
+}
