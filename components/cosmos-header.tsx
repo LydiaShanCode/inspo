@@ -10,11 +10,18 @@ interface CosmosHeaderProps {
   onSearch: (query: string) => void;
   selectedCategory?: Category;
   onCategoryChange: (category?: Category) => void;
+  selectedTag?: string;
+  onTagChange?: (tag?: string) => void;
 }
+
+// Curated tags shown as quick filters in the search popover.
+const PINNED_TAGS: { tag: string; label: string }[] = [
+  { tag: 'portfolio-site', label: 'Portfolio sites' },
+];
 
 const CATEGORIES: (Category | 'All')[] = ['All', 'UI', 'motion', 'typography', 'brand', 'product', 'writing'];
 
-export function CosmosHeader({ searchQuery, onSearch, selectedCategory, onCategoryChange }: CosmosHeaderProps) {
+export function CosmosHeader({ searchQuery, onSearch, selectedCategory, onCategoryChange, selectedTag, onTagChange }: CosmosHeaderProps) {
   return (
     <header className="sticky top-0 z-50 bg-white">
       <div className="max-w-[1800px] mx-auto px-5 lg:px-6">
@@ -30,6 +37,8 @@ export function CosmosHeader({ searchQuery, onSearch, selectedCategory, onCatego
               onChange={onSearch}
               selectedCategory={selectedCategory}
               onCategoryChange={onCategoryChange}
+              selectedTag={selectedTag}
+              onTagChange={onTagChange}
             />
           </div>
 
@@ -45,11 +54,15 @@ function SearchWithFilters({
   onChange,
   selectedCategory,
   onCategoryChange,
+  selectedTag,
+  onTagChange,
 }: {
   value: string;
   onChange: (q: string) => void;
   selectedCategory?: Category;
   onCategoryChange: (category?: Category) => void;
+  selectedTag?: string;
+  onTagChange?: (tag?: string) => void;
 }) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -70,6 +83,14 @@ function SearchWithFilters({
     setOpen(false);
     inputRef.current?.blur();
   };
+
+  const pickTag = (tag: string) => {
+    onTagChange?.(selectedTag === tag ? undefined : tag);
+    setOpen(false);
+    inputRef.current?.blur();
+  };
+
+  const selectedTagLabel = PINNED_TAGS.find((t) => t.tag === selectedTag)?.label ?? selectedTag;
 
   return (
     <div ref={rootRef} className="relative w-full max-w-[720px]">
@@ -117,6 +138,18 @@ function SearchWithFilters({
           </button>
         )}
 
+        {selectedTag && (
+          <button
+            type="button"
+            onClick={() => onTagChange?.(undefined)}
+            aria-label={`Remove ${selectedTagLabel} filter`}
+            className="mr-2 flex items-center gap-1 rounded-full bg-neutral-900 text-white text-xs font-medium pl-3 pr-2 h-7 shrink-0 hover:bg-neutral-700 transition-colors"
+          >
+            {selectedTagLabel}
+            <X className="w-3 h-3" />
+          </button>
+        )}
+
         {value && (
           <button
             type="button"
@@ -131,7 +164,7 @@ function SearchWithFilters({
             <X className="w-4 h-4" />
           </button>
         )}
-        {!value && !selectedCategory && <span className="w-3" />}
+        {!value && !selectedCategory && !selectedTag && <span className="w-3" />}
       </div>
 
       <div
@@ -163,6 +196,33 @@ function SearchWithFilters({
             );
           })}
         </div>
+
+        {onTagChange && (
+          <>
+            <p className="px-1 mt-5 mb-3 text-xs font-medium uppercase tracking-wide text-neutral-400">Tags</p>
+            <div className="flex flex-wrap gap-2.5">
+              {PINNED_TAGS.map(({ tag, label }) => {
+                const isActive = selectedTag === tag;
+                return (
+                  <button
+                    key={tag}
+                    type="button"
+                    tabIndex={open ? 0 : -1}
+                    onClick={() => pickTag(tag)}
+                    aria-pressed={isActive}
+                    className={`h-11 px-4 rounded-2xl text-[15px] font-medium transition-colors ${
+                      isActive
+                        ? 'bg-neutral-900 text-white'
+                        : 'bg-neutral-100 text-neutral-900 hover:bg-neutral-200'
+                    }`}
+                  >
+                    {label}
+                  </button>
+                );
+              })}
+            </div>
+          </>
+        )}
       </div>
     </div>
   );

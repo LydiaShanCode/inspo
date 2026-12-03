@@ -10,6 +10,7 @@ export default function HomePage() {
   const [loading, setLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<Category>();
+  const [selectedTag, setSelectedTag] = useState<string>();
 
   useEffect(() => {
     fetchEntries();
@@ -44,9 +45,12 @@ export default function HomePage() {
       // Category filter
       if (selectedCategory && entry.category !== selectedCategory) return false;
 
+      // Tag filter
+      if (selectedTag && !entry.tags.includes(selectedTag)) return false;
+
       return true;
     });
-  }, [entries, searchQuery, selectedCategory]);
+  }, [entries, searchQuery, selectedCategory, selectedTag]);
 
   if (loading) {
     return (
@@ -70,6 +74,8 @@ export default function HomePage() {
         onSearch={setSearchQuery}
         selectedCategory={selectedCategory}
         onCategoryChange={setSelectedCategory}
+        selectedTag={selectedTag}
+        onTagChange={setSelectedTag}
       />
       
       <main className="max-w-[1800px] mx-auto px-5 lg:px-6 py-8">
