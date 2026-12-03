@@ -91,6 +91,75 @@
   transform: scale(1.02);
 }
 
+/* Shimmer tilt: the card rotates toward the cursor while a glare spot and a
+   faint holographic band slide across it. --mx/--my/--rx/--ry/--shine-angle
+   are set from JS in entry-card.tsx. */
+.entry-card {
+  perspective: 900px;
+}
+
+.tilt-card {
+  --mx: 50%;
+  --my: 50%;
+  --rx: 0deg;
+  --ry: 0deg;
+  --shine-angle: 90deg;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease;
+  will-change: transform;
+}
+
+.tilt-card.is-tilting {
+  transition: transform 0.12s ease-out, box-shadow 0.3s ease;
+  box-shadow:
+    calc(var(--ry) * -1.2) calc(var(--rx) * 1.2 + 10px) 24px -12px rgba(0, 0, 0, 0.35);
+}
+
+.tilt-glare,
+.tilt-holo {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: inherit;
+}
+
+.tilt-glare {
+  background: radial-gradient(
+    circle at var(--mx) var(--my),
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0.18) 25%,
+    rgba(255, 255, 255, 0) 60%
+  );
+  mix-blend-mode: soft-light;
+}
+
+.tilt-holo {
+  background:
+    linear-gradient(
+      var(--shine-angle),
+      transparent 20%,
+      rgba(255, 119, 211, 0.35) 35%,
+      rgba(124, 224, 255, 0.35) 45%,
+      rgba(255, 246, 156, 0.35) 55%,
+      rgba(170, 140, 255, 0.35) 65%,
+      transparent 80%
+    );
+  background-size: 250% 250%;
+  background-position: var(--mx) var(--my);
+  mix-blend-mode: color-dodge;
+}
+
+.tilt-card.is-tilting .tilt-glare {
+  opacity: 1;
+}
+
+.tilt-card.is-tilting .tilt-holo {
+  opacity: 0.35;
+}
+
 /* Debossed logo: the glyph is rendered as a flat silhouette (transparent fill +
    zero-blur shadow), with a darker copy underneath peeking out along the top
    edge so it reads as pressed into the page. */

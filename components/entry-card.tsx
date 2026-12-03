@@ -25,6 +25,8 @@ export function EntryCard({ entry }: EntryCardProps) {
   const hasSourceUrl = !!entry.sourceUrl;
   const sourceHost = getHost(entry.sourceUrl);
   const videoRef = useRef<HTMLVideoElement>(null);
+  const tiltRef = useRef<HTMLDivElement>(null);
+  const frameRef = useRef<number | null>(null);
   const [isHovering, setIsHovering] = useState(false);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
 
@@ -47,15 +49,53 @@ export function EntryCard({ entry }: EntryCardProps) {
       }
     }
   }, [isHovering, hasVideo, prefersReducedMotion]);
+
+  useEffect(() => () => {
+    if (frameRef.current !== null) cancelAnimationFrame(frameRef.current);
+  }, []);
+
+  // Pointer-driven tilt + shimmer. Writes CSS variables directly (no re-render
+  // per mousemove); the visuals live in globals.css under .tilt-card.
+  const handlePointerMove = (e: React.PointerEvent<HTMLAnchorElement>) => {
+    if (prefersReducedMotion || e.pointerType !== 'mouse') return;
+    const el = tiltRef.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width;
+    const y = (e.clientY - rect.top) / rect.height;
+    if (frameRef.current !== null) cancelAnimationFrame(frameRef.current);
+    frameRef.current = requestAnimationFrame(() => {
+      el.style.setProperty('--mx', `${(x * 100).toFixed(2)}%`);
+      el.style.setProperty('--my', `${(y * 100).toFixed(2)}%`);
+      el.style.setProperty('--rx', `${((0.5 - y) * 10).toFixed(2)}deg`);
+      el.style.setProperty('--ry', `${((x - 0.5) * 12).toFixed(2)}deg`);
+      el.style.setProperty('--shine-angle', `${(x * 90 + y * 90).toFixed(1)}deg`);
+    });
+  };
+
+  const resetTilt = () => {
+    if (frameRef.current !== null) cancelAnimationFrame(frameRef.current);
+    const el = tiltRef.current;
+    if (!el) return;
+    el.style.setProperty('--rx', '0deg');
+    el.style.setProperty('--ry', '0deg');
+  };
   
   return (
     <Link 
       href={`/entry/${entry.id}`} 
       className="entry-card block group"
       onMouseEnter={() => setIsHovering(true)}
-      onMouseLeave={() => setIsHovering(false)}
+      onMouseLeave={() => {
+        setIsHovering(false);
+        resetTilt();
+      }}
+      onPointerMove={handlePointerMove}
     >
-      <div className="relative overflow-hidden rounded-sm">
+      <div
+        ref={tiltRef}
+        className={`tilt-card relative overflow-hidden rounded-sm ${isHovering && !prefersReducedMotion ? 'is-tilting' : ''}`}
+      >
         {/* Image/Video container */}
         <div className="relative w-full" style={{ aspectRatio: 'auto' }}>
           {coverImage && (
@@ -142,6 +182,14 @@ export function EntryCard({ entry }: EntryCardProps) {
           </div>
           )}
         </div>
+
+        {/* Shimmer: cursor-following glare + holographic sheen */}
+        {!prefersReducedMotion && (
+          <>
+            <div aria-hidden className="tilt-glare" />
+            <div aria-hidden className="tilt-holo" />
+          </>
+        )}
       </div>
     </Link>
   );
