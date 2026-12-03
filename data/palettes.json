@@ -1,0 +1,4818 @@
+{
+ "/uploads/a-kind-of-blue-music-viz.jpg:63581": [
+  {
+   "name": "black",
+   "hex": "#080807",
+   "weight": 0.885
+  },
+  {
+   "name": "gray",
+   "hex": "#6b6763",
+   "weight": 0.092
+  },
+  {
+   "name": "brown",
+   "hex": "#704d33",
+   "weight": 0.015
+  }
+ ],
+ "/uploads/agu-segui-paper-mono-zine.jpg:378334": [
+  {
+   "name": "gray",
+   "hex": "#9397a4",
+   "weight": 0.451
+  },
+  {
+   "name": "white",
+   "hex": "#e8ebed",
+   "weight": 0.374
+  },
+  {
+   "name": "blue",
+   "hex": "#9eacc7",
+   "weight": 0.095
+  },
+  {
+   "name": "purple",
+   "hex": "#9b7cb0",
+   "weight": 0.066
+  },
+  {
+   "name": "black",
+   "hex": "#2b262d",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/alex-marin-portfolio.jpg:133019": [
+  {
+   "name": "black",
+   "hex": "#0b0b0a",
+   "weight": 0.827
+  },
+  {
+   "name": "gray",
+   "hex": "#7f7f7e",
+   "weight": 0.145
+  },
+  {
+   "name": "white",
+   "hex": "#dedede",
+   "weight": 0.028
+  }
+ ],
+ "/uploads/amp-chronicles-poster.jpg:67964": [
+  {
+   "name": "white",
+   "hex": "#edf0e8",
+   "weight": 0.653
+  },
+  {
+   "name": "gray",
+   "hex": "#9fa095",
+   "weight": 0.135
+  },
+  {
+   "name": "yellow",
+   "hex": "#a8a177",
+   "weight": 0.085
+  },
+  {
+   "name": "orange",
+   "hex": "#a3875e",
+   "weight": 0.056
+  },
+  {
+   "name": "brown",
+   "hex": "#80663f",
+   "weight": 0.031
+  },
+  {
+   "name": "black",
+   "hex": "#242521",
+   "weight": 0.025
+  },
+  {
+   "name": "green",
+   "hex": "#7a8161",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/amp-mode-knob.jpg:134915": [
+  {
+   "name": "white",
+   "hex": "#f0f3ed",
+   "weight": 0.514
+  },
+  {
+   "name": "black",
+   "hex": "#212327",
+   "weight": 0.382
+  },
+  {
+   "name": "gray",
+   "hex": "#797b7b",
+   "weight": 0.097
+  }
+ ],
+ "/uploads/amp-onboarding.jpg:116501": [
+  {
+   "name": "gray",
+   "hex": "#bab2aa",
+   "weight": 0.583
+  },
+  {
+   "name": "white",
+   "hex": "#e8dfd8",
+   "weight": 0.234
+  },
+  {
+   "name": "orange",
+   "hex": "#d7beb6",
+   "weight": 0.105
+  },
+  {
+   "name": "blue",
+   "hex": "#8bc1e1",
+   "weight": 0.033
+  },
+  {
+   "name": "red",
+   "hex": "#d3b7b1",
+   "weight": 0.028
+  },
+  {
+   "name": "black",
+   "hex": "#1c261c",
+   "weight": 0.017
+  }
+ ],
+ "/uploads/amp-orb-poster.jpg:14587": [
+  {
+   "name": "white",
+   "hex": "#eff3ed",
+   "weight": 0.865
+  },
+  {
+   "name": "gray",
+   "hex": "#969a93",
+   "weight": 0.126
+  }
+ ],
+ "/uploads/arc-name-card.png:337100": [
+  {
+   "name": "white",
+   "hex": "#f8f7f4",
+   "weight": 0.87
+  },
+  {
+   "name": "orange",
+   "hex": "#de9e72",
+   "weight": 0.089
+  },
+  {
+   "name": "brown",
+   "hex": "#bf520c",
+   "weight": 0.033
+  }
+ ],
+ "/uploads/arena-12629568.jpg:194950": [
+  {
+   "name": "white",
+   "hex": "#d7d7d7",
+   "weight": 0.816
+  },
+  {
+   "name": "gray",
+   "hex": "#c5c5c5",
+   "weight": 0.184
+  }
+ ],
+ "/uploads/arena-26292338.jpg:123829": [
+  {
+   "name": "black",
+   "hex": "#060606",
+   "weight": 0.743
+  },
+  {
+   "name": "gray",
+   "hex": "#7b7b7b",
+   "weight": 0.21
+  },
+  {
+   "name": "white",
+   "hex": "#ededed",
+   "weight": 0.048
+  }
+ ],
+ "/uploads/arena-36893953.jpg:99614": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.917
+  },
+  {
+   "name": "gray",
+   "hex": "#939393",
+   "weight": 0.062
+  },
+  {
+   "name": "black",
+   "hex": "#252525",
+   "weight": 0.021
+  }
+ ],
+ "/uploads/arena-36894067.jpg:20814": [
+  {
+   "name": "black",
+   "hex": "#010101",
+   "weight": 0.976
+  },
+  {
+   "name": "gray",
+   "hex": "#6a6a6a",
+   "weight": 0.024
+  }
+ ],
+ "/uploads/arena-36894214.jpg:180397": [
+  {
+   "name": "black",
+   "hex": "#080808",
+   "weight": 0.871
+  },
+  {
+   "name": "gray",
+   "hex": "#6d6d6d",
+   "weight": 0.12
+  }
+ ],
+ "/uploads/arena-39215674.jpg:156638": [
+  {
+   "name": "black",
+   "hex": "#0f100f",
+   "weight": 0.712
+  },
+  {
+   "name": "gray",
+   "hex": "#918e8d",
+   "weight": 0.128
+  },
+  {
+   "name": "white",
+   "hex": "#ededea",
+   "weight": 0.083
+  },
+  {
+   "name": "brown",
+   "hex": "#aa670b",
+   "weight": 0.018
+  },
+  {
+   "name": "orange",
+   "hex": "#c78661",
+   "weight": 0.018
+  },
+  {
+   "name": "pink",
+   "hex": "#ae658e",
+   "weight": 0.016
+  },
+  {
+   "name": "blue",
+   "hex": "#407172",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-39215694.jpg:31698": [
+  {
+   "name": "white",
+   "hex": "#f6f6f5",
+   "weight": 0.977
+  },
+  {
+   "name": "black",
+   "hex": "#202029",
+   "weight": 0.02
+  }
+ ],
+ "/uploads/arena-39215700.jpg:73251": [
+  {
+   "name": "gray",
+   "hex": "#4c4c4b",
+   "weight": 0.849
+  },
+  {
+   "name": "white",
+   "hex": "#e9eae9",
+   "weight": 0.151
+  }
+ ],
+ "/uploads/arena-40641463.jpg:296992": [
+  {
+   "name": "white",
+   "hex": "#e7e7e7",
+   "weight": 0.611
+  },
+  {
+   "name": "gray",
+   "hex": "#a6a6a6",
+   "weight": 0.389
+  }
+ ],
+ "/uploads/arena-40641926.jpg:509299": [
+  {
+   "name": "white",
+   "hex": "#eeeee7",
+   "weight": 0.498
+  },
+  {
+   "name": "orange",
+   "hex": "#dbcaad",
+   "weight": 0.303
+  },
+  {
+   "name": "gray",
+   "hex": "#c8c1b1",
+   "weight": 0.128
+  },
+  {
+   "name": "yellow",
+   "hex": "#e7cf9a",
+   "weight": 0.042
+  },
+  {
+   "name": "green",
+   "hex": "#738d4f",
+   "weight": 0.015
+  }
+ ],
+ "/uploads/arena-40641932.jpg:23905": [
+  {
+   "name": "blue",
+   "hex": "#025a5a",
+   "weight": 0.979
+  },
+  {
+   "name": "white",
+   "hex": "#d0c9c9",
+   "weight": 0.018
+  }
+ ],
+ "/uploads/arena-40642110.jpg:411640": [
+  {
+   "name": "green",
+   "hex": "#88c196",
+   "weight": 0.997
+  }
+ ],
+ "/uploads/arena-40642160.jpg:31309": [
+  {
+   "name": "white",
+   "hex": "#ffffff",
+   "weight": 0.984
+  }
+ ],
+ "/uploads/arena-40642438.jpg:93005": [
+  {
+   "name": "white",
+   "hex": "#ebebec",
+   "weight": 0.966
+  },
+  {
+   "name": "gray",
+   "hex": "#a8a8ab",
+   "weight": 0.034
+  }
+ ],
+ "/uploads/arena-40642516.jpg:41492": [
+  {
+   "name": "brown",
+   "hex": "#63543d",
+   "weight": 0.3
+  },
+  {
+   "name": "black",
+   "hex": "#30271e",
+   "weight": 0.279
+  },
+  {
+   "name": "gray",
+   "hex": "#5b5445",
+   "weight": 0.244
+  },
+  {
+   "name": "yellow",
+   "hex": "#9c8e6d",
+   "weight": 0.111
+  },
+  {
+   "name": "orange",
+   "hex": "#c58658",
+   "weight": 0.049
+  },
+  {
+   "name": "blue",
+   "hex": "#6cc5dc",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/arena-40642519.jpg:16971": [
+  {
+   "name": "gray",
+   "hex": "#c4c1b5",
+   "weight": 0.688
+  },
+  {
+   "name": "white",
+   "hex": "#f0efec",
+   "weight": 0.282
+  },
+  {
+   "name": "black",
+   "hex": "#30292a",
+   "weight": 0.031
+  }
+ ],
+ "/uploads/arena-40642520.jpg:60927": [
+  {
+   "name": "white",
+   "hex": "#fefeff",
+   "weight": 0.34
+  },
+  {
+   "name": "black",
+   "hex": "#180c0e",
+   "weight": 0.279
+  },
+  {
+   "name": "orange",
+   "hex": "#a68e7b",
+   "weight": 0.145
+  },
+  {
+   "name": "gray",
+   "hex": "#938984",
+   "weight": 0.117
+  },
+  {
+   "name": "red",
+   "hex": "#7f4c45",
+   "weight": 0.084
+  },
+  {
+   "name": "brown",
+   "hex": "#775442",
+   "weight": 0.035
+  }
+ ],
+ "/uploads/arena-40642523.jpg:76266": [
+  {
+   "name": "gray",
+   "hex": "#9a9c9e",
+   "weight": 0.525
+  },
+  {
+   "name": "white",
+   "hex": "#ececed",
+   "weight": 0.475
+  }
+ ],
+ "/uploads/arena-40642538.jpg:19425": [
+  {
+   "name": "black",
+   "hex": "#0c0a09",
+   "weight": 0.424
+  },
+  {
+   "name": "yellow",
+   "hex": "#b2a241",
+   "weight": 0.371
+  },
+  {
+   "name": "white",
+   "hex": "#f7f7f7",
+   "weight": 0.15
+  },
+  {
+   "name": "gray",
+   "hex": "#5f5f5f",
+   "weight": 0.054
+  }
+ ],
+ "/uploads/arena-40642549.jpg:32829": [
+  {
+   "name": "black",
+   "hex": "#120d0e",
+   "weight": 0.716
+  },
+  {
+   "name": "gray",
+   "hex": "#807d7f",
+   "weight": 0.168
+  },
+  {
+   "name": "white",
+   "hex": "#f8f8f8",
+   "weight": 0.116
+  }
+ ],
+ "/uploads/arena-40642556.jpg:48785": [
+  {
+   "name": "black",
+   "hex": "#141614",
+   "weight": 0.658
+  },
+  {
+   "name": "gray",
+   "hex": "#818181",
+   "weight": 0.219
+  },
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.079
+  },
+  {
+   "name": "yellow",
+   "hex": "#c9c067",
+   "weight": 0.029
+  },
+  {
+   "name": "green",
+   "hex": "#3a4218",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/arena-40642571.jpg:26125": [
+  {
+   "name": "black",
+   "hex": "#242424",
+   "weight": 0.694
+  },
+  {
+   "name": "gray",
+   "hex": "#6f6f6d",
+   "weight": 0.13
+  },
+  {
+   "name": "white",
+   "hex": "#fefdfd",
+   "weight": 0.106
+  },
+  {
+   "name": "orange",
+   "hex": "#e4794c",
+   "weight": 0.044
+  },
+  {
+   "name": "brown",
+   "hex": "#822f0b",
+   "weight": 0.025
+  }
+ ],
+ "/uploads/arena-40642583.jpg:18591": [
+  {
+   "name": "black",
+   "hex": "#2b2a2a",
+   "weight": 0.396
+  },
+  {
+   "name": "white",
+   "hex": "#fdfdfc",
+   "weight": 0.379
+  },
+  {
+   "name": "gray",
+   "hex": "#6c6d6c",
+   "weight": 0.114
+  },
+  {
+   "name": "orange",
+   "hex": "#e7a06f",
+   "weight": 0.085
+  },
+  {
+   "name": "brown",
+   "hex": "#65432e",
+   "weight": 0.027
+  }
+ ],
+ "/uploads/arena-40642584.jpg:26043": [
+  {
+   "name": "black",
+   "hex": "#2a2a2a",
+   "weight": 0.745
+  },
+  {
+   "name": "red",
+   "hex": "#e25150",
+   "weight": 0.151
+  },
+  {
+   "name": "gray",
+   "hex": "#666868",
+   "weight": 0.087
+  },
+  {
+   "name": "white",
+   "hex": "#e8dada",
+   "weight": 0.018
+  }
+ ],
+ "/uploads/arena-40642585.jpg:23257": [
+  {
+   "name": "black",
+   "hex": "#262626",
+   "weight": 0.681
+  },
+  {
+   "name": "gray",
+   "hex": "#606061",
+   "weight": 0.184
+  },
+  {
+   "name": "orange",
+   "hex": "#eca34d",
+   "weight": 0.105
+  },
+  {
+   "name": "brown",
+   "hex": "#6e5132",
+   "weight": 0.03
+  }
+ ],
+ "/uploads/arena-40642589.jpg:67191": [
+  {
+   "name": "black",
+   "hex": "#252525",
+   "weight": 0.691
+  },
+  {
+   "name": "gray",
+   "hex": "#504f4f",
+   "weight": 0.174
+  },
+  {
+   "name": "yellow",
+   "hex": "#ba9b10",
+   "weight": 0.128
+  }
+ ],
+ "/uploads/arena-40642598.jpg:181789": [
+  {
+   "name": "white",
+   "hex": "#e1e2de",
+   "weight": 0.352
+  },
+  {
+   "name": "gray",
+   "hex": "#a8a1a9",
+   "weight": 0.175
+  },
+  {
+   "name": "blue",
+   "hex": "#337e83",
+   "weight": 0.147
+  },
+  {
+   "name": "brown",
+   "hex": "#674e2a",
+   "weight": 0.085
+  },
+  {
+   "name": "pink",
+   "hex": "#ca9eb7",
+   "weight": 0.08
+  },
+  {
+   "name": "black",
+   "hex": "#241e15",
+   "weight": 0.073
+  },
+  {
+   "name": "green",
+   "hex": "#5c9268",
+   "weight": 0.062
+  },
+  {
+   "name": "yellow",
+   "hex": "#4d4627",
+   "weight": 0.017
+  }
+ ],
+ "/uploads/arena-40642749.jpg:22261": [
+  {
+   "name": "green",
+   "hex": "#d1ff00",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-40642799.jpg:186014": [
+  {
+   "name": "black",
+   "hex": "#202019",
+   "weight": 0.643
+  },
+  {
+   "name": "gray",
+   "hex": "#8b8580",
+   "weight": 0.347
+  }
+ ],
+ "/uploads/arena-40642826.jpg:247404": [
+  {
+   "name": "white",
+   "hex": "#f1efee",
+   "weight": 0.885
+  },
+  {
+   "name": "gray",
+   "hex": "#b1a9a6",
+   "weight": 0.105
+  }
+ ],
+ "/uploads/arena-40643056.jpg:165985": [
+  {
+   "name": "white",
+   "hex": "#efeeea",
+   "weight": 0.586
+  },
+  {
+   "name": "gray",
+   "hex": "#958b7f",
+   "weight": 0.148
+  },
+  {
+   "name": "brown",
+   "hex": "#664a2d",
+   "weight": 0.14
+  },
+  {
+   "name": "orange",
+   "hex": "#a18465",
+   "weight": 0.066
+  },
+  {
+   "name": "black",
+   "hex": "#232019",
+   "weight": 0.052
+  }
+ ],
+ "/uploads/arena-40643136.jpg:117995": [
+  {
+   "name": "white",
+   "hex": "#e1e1e1",
+   "weight": 0.752
+  },
+  {
+   "name": "gray",
+   "hex": "#a4a3a3",
+   "weight": 0.141
+  },
+  {
+   "name": "orange",
+   "hex": "#e69b37",
+   "weight": 0.066
+  },
+  {
+   "name": "yellow",
+   "hex": "#f1b126",
+   "weight": 0.03
+  },
+  {
+   "name": "black",
+   "hex": "#141414",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/arena-40643390.jpg:153724": [
+  {
+   "name": "black",
+   "hex": "#0c0d0f",
+   "weight": 0.974
+  },
+  {
+   "name": "gray",
+   "hex": "#737679",
+   "weight": 0.023
+  }
+ ],
+ "/uploads/arena-40643523.jpg:262487": [
+  {
+   "name": "gray",
+   "hex": "#787068",
+   "weight": 0.414
+  },
+  {
+   "name": "black",
+   "hex": "#221e1d",
+   "weight": 0.334
+  },
+  {
+   "name": "red",
+   "hex": "#a57671",
+   "weight": 0.084
+  },
+  {
+   "name": "orange",
+   "hex": "#be9c88",
+   "weight": 0.046
+  },
+  {
+   "name": "white",
+   "hex": "#e3eceb",
+   "weight": 0.042
+  },
+  {
+   "name": "green",
+   "hex": "#dde998",
+   "weight": 0.027
+  },
+  {
+   "name": "brown",
+   "hex": "#5f3b2c",
+   "weight": 0.025
+  },
+  {
+   "name": "yellow",
+   "hex": "#dad993",
+   "weight": 0.016
+  },
+  {
+   "name": "blue",
+   "hex": "#bcd4e2",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/arena-40644062.jpg:108527": [
+  {
+   "name": "black",
+   "hex": "#060606",
+   "weight": 0.929
+  },
+  {
+   "name": "gray",
+   "hex": "#484848",
+   "weight": 0.069
+  }
+ ],
+ "/uploads/arena-40644118.jpg:25660": [
+  {
+   "name": "blue",
+   "hex": "#88b7bd",
+   "weight": 0.516
+  },
+  {
+   "name": "orange",
+   "hex": "#fd6f23",
+   "weight": 0.458
+  },
+  {
+   "name": "gray",
+   "hex": "#9eb3ab",
+   "weight": 0.025
+  }
+ ],
+ "/uploads/arena-40644298.jpg:20781": [
+  {
+   "name": "white",
+   "hex": "#fafaf7",
+   "weight": 0.457
+  },
+  {
+   "name": "black",
+   "hex": "#080707",
+   "weight": 0.286
+  },
+  {
+   "name": "gray",
+   "hex": "#858481",
+   "weight": 0.138
+  },
+  {
+   "name": "green",
+   "hex": "#a2b560",
+   "weight": 0.05
+  },
+  {
+   "name": "orange",
+   "hex": "#c1957c",
+   "weight": 0.036
+  },
+  {
+   "name": "brown",
+   "hex": "#654533",
+   "weight": 0.02
+  }
+ ],
+ "/uploads/arena-40645794.jpg:154417": [
+  {
+   "name": "white",
+   "hex": "#f1f0f1",
+   "weight": 0.398
+  },
+  {
+   "name": "yellow",
+   "hex": "#d8cb2b",
+   "weight": 0.282
+  },
+  {
+   "name": "black",
+   "hex": "#101013",
+   "weight": 0.16
+  },
+  {
+   "name": "gray",
+   "hex": "#a3a09f",
+   "weight": 0.097
+  },
+  {
+   "name": "orange",
+   "hex": "#c8a989",
+   "weight": 0.025
+  },
+  {
+   "name": "blue",
+   "hex": "#7a8aab",
+   "weight": 0.016
+  }
+ ],
+ "/uploads/arena-40645797.jpg:168633": [
+  {
+   "name": "white",
+   "hex": "#ebeceb",
+   "weight": 0.318
+  },
+  {
+   "name": "yellow",
+   "hex": "#d9cc2b",
+   "weight": 0.291
+  },
+  {
+   "name": "gray",
+   "hex": "#979e9a",
+   "weight": 0.085
+  },
+  {
+   "name": "blue",
+   "hex": "#88b7ca",
+   "weight": 0.08
+  },
+  {
+   "name": "red",
+   "hex": "#c25146",
+   "weight": 0.068
+  },
+  {
+   "name": "black",
+   "hex": "#1e1716",
+   "weight": 0.051
+  },
+  {
+   "name": "brown",
+   "hex": "#704225",
+   "weight": 0.046
+  },
+  {
+   "name": "orange",
+   "hex": "#bb8866",
+   "weight": 0.035
+  },
+  {
+   "name": "green",
+   "hex": "#8ebb8f",
+   "weight": 0.025
+  }
+ ],
+ "/uploads/arena-40645960.jpg:92998": [
+  {
+   "name": "black",
+   "hex": "#0c0d0e",
+   "weight": 0.843
+  },
+  {
+   "name": "blue",
+   "hex": "#2684d1",
+   "weight": 0.079
+  },
+  {
+   "name": "gray",
+   "hex": "#878687",
+   "weight": 0.07
+  }
+ ],
+ "/uploads/arena-40646132.jpg:265794": [
+  {
+   "name": "white",
+   "hex": "#f1f1f1",
+   "weight": 0.918
+  },
+  {
+   "name": "gray",
+   "hex": "#ababab",
+   "weight": 0.07
+  }
+ ],
+ "/uploads/arena-41006068.jpg:171308": [
+  {
+   "name": "white",
+   "hex": "#fafafa",
+   "weight": 0.893
+  },
+  {
+   "name": "blue",
+   "hex": "#77d3f6",
+   "weight": 0.063
+  },
+  {
+   "name": "gray",
+   "hex": "#8f9090",
+   "weight": 0.034
+  },
+  {
+   "name": "black",
+   "hex": "#1f1f1f",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-41344659.jpg:19981": [
+  {
+   "name": "black",
+   "hex": "#0e0e0e",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-41410234.jpg:180746": [
+  {
+   "name": "white",
+   "hex": "#f9f8eb",
+   "weight": 0.997
+  }
+ ],
+ "/uploads/arena-41685017.jpg:33699": [
+  {
+   "name": "white",
+   "hex": "#f9f9f8",
+   "weight": 0.604
+  },
+  {
+   "name": "gray",
+   "hex": "#8d8784",
+   "weight": 0.375
+  },
+  {
+   "name": "black",
+   "hex": "#382d28",
+   "weight": 0.021
+  }
+ ],
+ "/uploads/arena-41685042.jpg:34650": [
+  {
+   "name": "white",
+   "hex": "#f0f2f4",
+   "weight": 0.504
+  },
+  {
+   "name": "blue",
+   "hex": "#486175",
+   "weight": 0.356
+  },
+  {
+   "name": "gray",
+   "hex": "#a2afb9",
+   "weight": 0.14
+  }
+ ],
+ "/uploads/arena-41687057.jpg:143232": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.718
+  },
+  {
+   "name": "orange",
+   "hex": "#ceb28f",
+   "weight": 0.106
+  },
+  {
+   "name": "gray",
+   "hex": "#7f7e77",
+   "weight": 0.075
+  },
+  {
+   "name": "black",
+   "hex": "#262320",
+   "weight": 0.06
+  },
+  {
+   "name": "brown",
+   "hex": "#6f5633",
+   "weight": 0.019
+  },
+  {
+   "name": "yellow",
+   "hex": "#aca274",
+   "weight": 0.015
+  }
+ ],
+ "/uploads/arena-41687064.jpg:145527": [
+  {
+   "name": "white",
+   "hex": "#f9f9f8",
+   "weight": 0.718
+  },
+  {
+   "name": "orange",
+   "hex": "#b49d7d",
+   "weight": 0.109
+  },
+  {
+   "name": "gray",
+   "hex": "#777570",
+   "weight": 0.065
+  },
+  {
+   "name": "black",
+   "hex": "#1d1e20",
+   "weight": 0.059
+  },
+  {
+   "name": "yellow",
+   "hex": "#b9ac7f",
+   "weight": 0.029
+  },
+  {
+   "name": "brown",
+   "hex": "#685029",
+   "weight": 0.015
+  }
+ ],
+ "/uploads/arena-41687068.jpg:142023": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.703
+  },
+  {
+   "name": "gray",
+   "hex": "#898581",
+   "weight": 0.102
+  },
+  {
+   "name": "orange",
+   "hex": "#a9907a",
+   "weight": 0.096
+  },
+  {
+   "name": "black",
+   "hex": "#242323",
+   "weight": 0.049
+  },
+  {
+   "name": "brown",
+   "hex": "#694b2a",
+   "weight": 0.029
+  },
+  {
+   "name": "yellow",
+   "hex": "#9a8f5d",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-41687074.jpg:143821": [
+  {
+   "name": "white",
+   "hex": "#f9f9f8",
+   "weight": 0.71
+  },
+  {
+   "name": "orange",
+   "hex": "#a88e73",
+   "weight": 0.123
+  },
+  {
+   "name": "gray",
+   "hex": "#918f89",
+   "weight": 0.089
+  },
+  {
+   "name": "black",
+   "hex": "#2e2d2f",
+   "weight": 0.032
+  },
+  {
+   "name": "brown",
+   "hex": "#775739",
+   "weight": 0.022
+  },
+  {
+   "name": "yellow",
+   "hex": "#a39566",
+   "weight": 0.013
+  }
+ ],
+ "/uploads/arena-41687080.jpg:118608": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.707
+  },
+  {
+   "name": "orange",
+   "hex": "#bf9b6d",
+   "weight": 0.214
+  },
+  {
+   "name": "gray",
+   "hex": "#6a675e",
+   "weight": 0.028
+  },
+  {
+   "name": "brown",
+   "hex": "#765c3a",
+   "weight": 0.023
+  },
+  {
+   "name": "black",
+   "hex": "#3f3b31",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/arena-41687108.jpg:75384": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.698
+  },
+  {
+   "name": "orange",
+   "hex": "#ac9284",
+   "weight": 0.076
+  },
+  {
+   "name": "gray",
+   "hex": "#9a8d89",
+   "weight": 0.075
+  },
+  {
+   "name": "brown",
+   "hex": "#66473b",
+   "weight": 0.064
+  },
+  {
+   "name": "red",
+   "hex": "#905a56",
+   "weight": 0.046
+  },
+  {
+   "name": "blue",
+   "hex": "#4c63af",
+   "weight": 0.019
+  },
+  {
+   "name": "yellow",
+   "hex": "#b19f61",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/arena-41687127.jpg:104371": [
+  {
+   "name": "white",
+   "hex": "#fafafa",
+   "weight": 0.698
+  },
+  {
+   "name": "orange",
+   "hex": "#c9a778",
+   "weight": 0.261
+  },
+  {
+   "name": "yellow",
+   "hex": "#b09e72",
+   "weight": 0.017
+  },
+  {
+   "name": "brown",
+   "hex": "#866234",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/arena-41687130.jpg:88847": [
+  {
+   "name": "white",
+   "hex": "#f9f9f8",
+   "weight": 0.71
+  },
+  {
+   "name": "orange",
+   "hex": "#bb8f5d",
+   "weight": 0.153
+  },
+  {
+   "name": "brown",
+   "hex": "#815d35",
+   "weight": 0.086
+  },
+  {
+   "name": "gray",
+   "hex": "#64645a",
+   "weight": 0.035
+  }
+ ],
+ "/uploads/arena-41687139.jpg:136011": [
+  {
+   "name": "white",
+   "hex": "#f8f8f8",
+   "weight": 0.707
+  },
+  {
+   "name": "orange",
+   "hex": "#bf9d6f",
+   "weight": 0.178
+  },
+  {
+   "name": "gray",
+   "hex": "#656257",
+   "weight": 0.047
+  },
+  {
+   "name": "brown",
+   "hex": "#81613a",
+   "weight": 0.025
+  },
+  {
+   "name": "black",
+   "hex": "#30302a",
+   "weight": 0.025
+  },
+  {
+   "name": "yellow",
+   "hex": "#a99c76",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/arena-41687149.jpg:87962": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.698
+  },
+  {
+   "name": "orange",
+   "hex": "#a38c6f",
+   "weight": 0.124
+  },
+  {
+   "name": "gray",
+   "hex": "#908b85",
+   "weight": 0.066
+  },
+  {
+   "name": "brown",
+   "hex": "#72573e",
+   "weight": 0.053
+  },
+  {
+   "name": "red",
+   "hex": "#ae736e",
+   "weight": 0.025
+  },
+  {
+   "name": "yellow",
+   "hex": "#c2b392",
+   "weight": 0.019
+  }
+ ],
+ "/uploads/arena-41687170.jpg:104670": [
+  {
+   "name": "white",
+   "hex": "#f8f8f8",
+   "weight": 0.711
+  },
+  {
+   "name": "gray",
+   "hex": "#928a8b",
+   "weight": 0.071
+  },
+  {
+   "name": "yellow",
+   "hex": "#d4c290",
+   "weight": 0.061
+  },
+  {
+   "name": "orange",
+   "hex": "#b59882",
+   "weight": 0.058
+  },
+  {
+   "name": "black",
+   "hex": "#2f272b",
+   "weight": 0.033
+  },
+  {
+   "name": "brown",
+   "hex": "#614637",
+   "weight": 0.027
+  },
+  {
+   "name": "blue",
+   "hex": "#7086ba",
+   "weight": 0.019
+  },
+  {
+   "name": "pink",
+   "hex": "#885a85",
+   "weight": 0.015
+  }
+ ],
+ "/uploads/arena-41687173.jpg:69524": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.765
+  },
+  {
+   "name": "orange",
+   "hex": "#d1ab83",
+   "weight": 0.137
+  },
+  {
+   "name": "black",
+   "hex": "#231e18",
+   "weight": 0.056
+  },
+  {
+   "name": "gray",
+   "hex": "#8c8783",
+   "weight": 0.034
+  }
+ ],
+ "/uploads/arena-41711505.jpg:31823": [
+  {
+   "name": "black",
+   "hex": "#010101",
+   "weight": 0.996
+  }
+ ],
+ "/uploads/arena-41712965.jpg:41763": [
+  {
+   "name": "black",
+   "hex": "#1d1d21",
+   "weight": 0.887
+  },
+  {
+   "name": "gray",
+   "hex": "#605d5d",
+   "weight": 0.076
+  },
+  {
+   "name": "brown",
+   "hex": "#5e3f34",
+   "weight": 0.028
+  }
+ ],
+ "/uploads/arena-41712987.jpg:47617": [
+  {
+   "name": "black",
+   "hex": "#001a35",
+   "weight": 0.969
+  },
+  {
+   "name": "blue",
+   "hex": "#243850",
+   "weight": 0.031
+  }
+ ],
+ "/uploads/arena-41725283.jpg:202674": [
+  {
+   "name": "white",
+   "hex": "#fdfdfd",
+   "weight": 0.808
+  },
+  {
+   "name": "gray",
+   "hex": "#787d7d",
+   "weight": 0.124
+  },
+  {
+   "name": "black",
+   "hex": "#2a2b2a",
+   "weight": 0.046
+  },
+  {
+   "name": "red",
+   "hex": "#f49aa5",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/arena-41727285.jpg:144485": [
+  {
+   "name": "white",
+   "hex": "#ededed",
+   "weight": 0.862
+  },
+  {
+   "name": "gray",
+   "hex": "#a2a2a2",
+   "weight": 0.123
+  },
+  {
+   "name": "red",
+   "hex": "#f19a87",
+   "weight": 0.015
+  }
+ ],
+ "/uploads/arena-41727304.jpg:106150": [
+  {
+   "name": "black",
+   "hex": "#020201",
+   "weight": 0.814
+  },
+  {
+   "name": "yellow",
+   "hex": "#d9cc28",
+   "weight": 0.072
+  },
+  {
+   "name": "white",
+   "hex": "#d9dde0",
+   "weight": 0.057
+  },
+  {
+   "name": "gray",
+   "hex": "#8a8e90",
+   "weight": 0.056
+  }
+ ],
+ "/uploads/arena-41727387.jpg:199641": [
+  {
+   "name": "gray",
+   "hex": "#7f7f7f",
+   "weight": 0.589
+  },
+  {
+   "name": "yellow",
+   "hex": "#eace31",
+   "weight": 0.399
+  },
+  {
+   "name": "white",
+   "hex": "#dfdfe3",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/arena-41729079.jpg:22758": [
+  {
+   "name": "white",
+   "hex": "#fefefe",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-41876950.jpg:101118": [
+  {
+   "name": "black",
+   "hex": "#101111",
+   "weight": 0.798
+  },
+  {
+   "name": "pink",
+   "hex": "#dea4dc",
+   "weight": 0.089
+  },
+  {
+   "name": "green",
+   "hex": "#5edc62",
+   "weight": 0.042
+  },
+  {
+   "name": "gray",
+   "hex": "#746273",
+   "weight": 0.032
+  },
+  {
+   "name": "purple",
+   "hex": "#a581dc",
+   "weight": 0.022
+  },
+  {
+   "name": "blue",
+   "hex": "#6356bc",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-41876953.jpg:138738": [
+  {
+   "name": "black",
+   "hex": "#14171b",
+   "weight": 0.904
+  },
+  {
+   "name": "gray",
+   "hex": "#757979",
+   "weight": 0.039
+  },
+  {
+   "name": "blue",
+   "hex": "#1d3d45",
+   "weight": 0.034
+  },
+  {
+   "name": "green",
+   "hex": "#318455",
+   "weight": 0.013
+  },
+  {
+   "name": "white",
+   "hex": "#d8dad7",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-41877445.jpg:313854": [
+  {
+   "name": "black",
+   "hex": "#0f0f0f",
+   "weight": 0.444
+  },
+  {
+   "name": "gray",
+   "hex": "#7e8080",
+   "weight": 0.139
+  },
+  {
+   "name": "red",
+   "hex": "#bc2d2c",
+   "weight": 0.124
+  },
+  {
+   "name": "blue",
+   "hex": "#506caf",
+   "weight": 0.106
+  },
+  {
+   "name": "white",
+   "hex": "#ede5e1",
+   "weight": 0.092
+  },
+  {
+   "name": "green",
+   "hex": "#a0ca31",
+   "weight": 0.058
+  },
+  {
+   "name": "yellow",
+   "hex": "#d7ce5f",
+   "weight": 0.016
+  },
+  {
+   "name": "purple",
+   "hex": "#462a67",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-41879409.jpg:137734": [
+  {
+   "name": "black",
+   "hex": "#0c0e12",
+   "weight": 0.927
+  },
+  {
+   "name": "blue",
+   "hex": "#495078",
+   "weight": 0.033
+  },
+  {
+   "name": "gray",
+   "hex": "#666768",
+   "weight": 0.024
+  },
+  {
+   "name": "purple",
+   "hex": "#604c94",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/arena-41896319.jpg:115820": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.918
+  },
+  {
+   "name": "gray",
+   "hex": "#898989",
+   "weight": 0.054
+  },
+  {
+   "name": "black",
+   "hex": "#131414",
+   "weight": 0.025
+  }
+ ],
+ "/uploads/arena-41896321.jpg:156395": [
+  {
+   "name": "white",
+   "hex": "#fafafa",
+   "weight": 0.987
+  },
+  {
+   "name": "gray",
+   "hex": "#a1a1a1",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/arena-41896325.jpg:93434": [
+  {
+   "name": "white",
+   "hex": "#fbfbfb",
+   "weight": 0.869
+  },
+  {
+   "name": "blue",
+   "hex": "#6568d8",
+   "weight": 0.072
+  },
+  {
+   "name": "purple",
+   "hex": "#8160d0",
+   "weight": 0.051
+  }
+ ],
+ "/uploads/arena-42098744.jpg:109914": [
+  {
+   "name": "white",
+   "hex": "#fbfbfb",
+   "weight": 0.956
+  },
+  {
+   "name": "gray",
+   "hex": "#a5a5a5",
+   "weight": 0.038
+  }
+ ],
+ "/uploads/arena-42098757.jpg:47391": [
+  {
+   "name": "white",
+   "hex": "#f6f6f6",
+   "weight": 0.997
+  }
+ ],
+ "/uploads/arena-42098758.jpg:173633": [
+  {
+   "name": "white",
+   "hex": "#f0f0ef",
+   "weight": 0.681
+  },
+  {
+   "name": "gray",
+   "hex": "#9a9596",
+   "weight": 0.141
+  },
+  {
+   "name": "black",
+   "hex": "#1e1e1f",
+   "weight": 0.056
+  },
+  {
+   "name": "blue",
+   "hex": "#68839b",
+   "weight": 0.037
+  },
+  {
+   "name": "orange",
+   "hex": "#d1b5a2",
+   "weight": 0.033
+  },
+  {
+   "name": "purple",
+   "hex": "#9572c8",
+   "weight": 0.026
+  }
+ ],
+ "/uploads/arena-42098760.jpg:223096": [
+  {
+   "name": "black",
+   "hex": "#1c1b1b",
+   "weight": 0.898
+  },
+  {
+   "name": "gray",
+   "hex": "#5c5c5a",
+   "weight": 0.071
+  },
+  {
+   "name": "red",
+   "hex": "#c05147",
+   "weight": 0.01
+  },
+  {
+   "name": "blue",
+   "hex": "#2c5653",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-42098763.jpg:142190": [
+  {
+   "name": "white",
+   "hex": "#f4f4f4",
+   "weight": 0.822
+  },
+  {
+   "name": "yellow",
+   "hex": "#dbb040",
+   "weight": 0.074
+  },
+  {
+   "name": "gray",
+   "hex": "#999794",
+   "weight": 0.046
+  },
+  {
+   "name": "black",
+   "hex": "#161414",
+   "weight": 0.026
+  },
+  {
+   "name": "brown",
+   "hex": "#765d1e",
+   "weight": 0.016
+  }
+ ],
+ "/uploads/arena-42098768.jpg:84445": [
+  {
+   "name": "black",
+   "hex": "#0e0e0e",
+   "weight": 0.992
+  }
+ ],
+ "/uploads/arena-42110599.jpg:181028": [
+  {
+   "name": "black",
+   "hex": "#060606",
+   "weight": 0.885
+  },
+  {
+   "name": "white",
+   "hex": "#f0f0f0",
+   "weight": 0.059
+  },
+  {
+   "name": "gray",
+   "hex": "#787677",
+   "weight": 0.033
+  },
+  {
+   "name": "pink",
+   "hex": "#ebbecd",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-42227349.jpg:67993": [
+  {
+   "name": "white",
+   "hex": "#fcfae9",
+   "weight": 0.773
+  },
+  {
+   "name": "gray",
+   "hex": "#a1aa94",
+   "weight": 0.223
+  }
+ ],
+ "/uploads/arena-42227372.jpg:77488": [
+  {
+   "name": "green",
+   "hex": "#5e924a",
+   "weight": 0.495
+  },
+  {
+   "name": "black",
+   "hex": "#1b3318",
+   "weight": 0.425
+  },
+  {
+   "name": "white",
+   "hex": "#ecede9",
+   "weight": 0.05
+  },
+  {
+   "name": "gray",
+   "hex": "#869484",
+   "weight": 0.03
+  }
+ ],
+ "/uploads/arena-42227408.jpg:95921": [
+  {
+   "name": "blue",
+   "hex": "#398390",
+   "weight": 0.589
+  },
+  {
+   "name": "black",
+   "hex": "#011a25",
+   "weight": 0.208
+  },
+  {
+   "name": "green",
+   "hex": "#94b194",
+   "weight": 0.063
+  },
+  {
+   "name": "gray",
+   "hex": "#9ca59d",
+   "weight": 0.063
+  },
+  {
+   "name": "white",
+   "hex": "#e3e5db",
+   "weight": 0.052
+  },
+  {
+   "name": "yellow",
+   "hex": "#c6c894",
+   "weight": 0.026
+  }
+ ],
+ "/uploads/arena-42227894.jpg:230036": [
+  {
+   "name": "white",
+   "hex": "#fbfbfb",
+   "weight": 0.561
+  },
+  {
+   "name": "gray",
+   "hex": "#7d7d7d",
+   "weight": 0.26
+  },
+  {
+   "name": "black",
+   "hex": "#121212",
+   "weight": 0.179
+  }
+ ],
+ "/uploads/arena-42422192.jpg:238297": [
+  {
+   "name": "white",
+   "hex": "#f4f5f2",
+   "weight": 0.807
+  },
+  {
+   "name": "gray",
+   "hex": "#a7a8a7",
+   "weight": 0.06
+  },
+  {
+   "name": "green",
+   "hex": "#a8e29e",
+   "weight": 0.054
+  },
+  {
+   "name": "orange",
+   "hex": "#e0b376",
+   "weight": 0.032
+  },
+  {
+   "name": "blue",
+   "hex": "#456bad",
+   "weight": 0.017
+  },
+  {
+   "name": "yellow",
+   "hex": "#e6cf92",
+   "weight": 0.013
+  }
+ ],
+ "/uploads/arena-42486751.jpg:363481": [
+  {
+   "name": "white",
+   "hex": "#eae7e5",
+   "weight": 0.483
+  },
+  {
+   "name": "orange",
+   "hex": "#d8975e",
+   "weight": 0.28
+  },
+  {
+   "name": "brown",
+   "hex": "#7c471e",
+   "weight": 0.145
+  },
+  {
+   "name": "gray",
+   "hex": "#9e9f9a",
+   "weight": 0.039
+  },
+  {
+   "name": "black",
+   "hex": "#1c2d1f",
+   "weight": 0.03
+  },
+  {
+   "name": "green",
+   "hex": "#ddf05d",
+   "weight": 0.017
+  }
+ ],
+ "/uploads/arena-42535241.jpg:144429": [
+  {
+   "name": "gray",
+   "hex": "#afafaf",
+   "weight": 0.835
+  },
+  {
+   "name": "black",
+   "hex": "#141413",
+   "weight": 0.116
+  },
+  {
+   "name": "yellow",
+   "hex": "#deb80e",
+   "weight": 0.041
+  }
+ ],
+ "/uploads/arena-42544002.jpg:189962": [
+  {
+   "name": "black",
+   "hex": "#0e0e0e",
+   "weight": 0.955
+  },
+  {
+   "name": "blue",
+   "hex": "#246eb8",
+   "weight": 0.019
+  },
+  {
+   "name": "gray",
+   "hex": "#565656",
+   "weight": 0.017
+  }
+ ],
+ "/uploads/arena-42741999.jpg:48985": [
+  {
+   "name": "white",
+   "hex": "#e8ddde",
+   "weight": 0.938
+  },
+  {
+   "name": "gray",
+   "hex": "#9c9e92",
+   "weight": 0.04
+  },
+  {
+   "name": "black",
+   "hex": "#252f22",
+   "weight": 0.022
+  }
+ ],
+ "/uploads/arena-42742019.jpg:176861": [
+  {
+   "name": "white",
+   "hex": "#f2f2f2",
+   "weight": 0.732
+  },
+  {
+   "name": "gray",
+   "hex": "#a6a7a3",
+   "weight": 0.156
+  },
+  {
+   "name": "black",
+   "hex": "#191814",
+   "weight": 0.072
+  },
+  {
+   "name": "green",
+   "hex": "#7c9663",
+   "weight": 0.032
+  }
+ ],
+ "/uploads/arena-42742021.jpg:49157": [
+  {
+   "name": "white",
+   "hex": "#feffff",
+   "weight": 0.951
+  },
+  {
+   "name": "blue",
+   "hex": "#bfccf4",
+   "weight": 0.049
+  }
+ ],
+ "/uploads/arena-42742024.jpg:12436": [
+  {
+   "name": "red",
+   "hex": "#ff98a3",
+   "weight": 0.996
+  }
+ ],
+ "/uploads/arena-42742027.jpg:206114": [
+  {
+   "name": "white",
+   "hex": "#f3f4f9",
+   "weight": 0.799
+  },
+  {
+   "name": "gray",
+   "hex": "#99979e",
+   "weight": 0.076
+  },
+  {
+   "name": "yellow",
+   "hex": "#f3dc7d",
+   "weight": 0.076
+  },
+  {
+   "name": "black",
+   "hex": "#282a2e",
+   "weight": 0.026
+  },
+  {
+   "name": "blue",
+   "hex": "#bad0e8",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/arena-42742030.jpg:103340": [
+  {
+   "name": "black",
+   "hex": "#101211",
+   "weight": 0.846
+  },
+  {
+   "name": "gray",
+   "hex": "#8d8c7f",
+   "weight": 0.099
+  },
+  {
+   "name": "green",
+   "hex": "#5edd62",
+   "weight": 0.042
+  }
+ ],
+ "/uploads/arena-42897382.jpg:114815": [
+  {
+   "name": "white",
+   "hex": "#eceaea",
+   "weight": 0.648
+  },
+  {
+   "name": "gray",
+   "hex": "#a6a3a6",
+   "weight": 0.22
+  },
+  {
+   "name": "black",
+   "hex": "#1d2025",
+   "weight": 0.064
+  },
+  {
+   "name": "blue",
+   "hex": "#4e81c4",
+   "weight": 0.042
+  },
+  {
+   "name": "pink",
+   "hex": "#aa8693",
+   "weight": 0.02
+  }
+ ],
+ "/uploads/arena-42897398.jpg:111214": [
+  {
+   "name": "white",
+   "hex": "#f4edee",
+   "weight": 0.83
+  },
+  {
+   "name": "gray",
+   "hex": "#949194",
+   "weight": 0.084
+  },
+  {
+   "name": "blue",
+   "hex": "#5382c1",
+   "weight": 0.055
+  },
+  {
+   "name": "black",
+   "hex": "#252526",
+   "weight": 0.025
+  }
+ ],
+ "/uploads/arena-42897424.jpg:111644": [
+  {
+   "name": "black",
+   "hex": "#1f1f1f",
+   "weight": 0.493
+  },
+  {
+   "name": "white",
+   "hex": "#f5f5f3",
+   "weight": 0.364
+  },
+  {
+   "name": "gray",
+   "hex": "#989695",
+   "weight": 0.094
+  },
+  {
+   "name": "blue",
+   "hex": "#68a3e6",
+   "weight": 0.033
+  }
+ ],
+ "/uploads/arena-43055703.jpg:164835": [
+  {
+   "name": "white",
+   "hex": "#f0f0f2",
+   "weight": 0.713
+  },
+  {
+   "name": "black",
+   "hex": "#0b0b0b",
+   "weight": 0.18
+  },
+  {
+   "name": "gray",
+   "hex": "#7e7e7d",
+   "weight": 0.097
+  }
+ ],
+ "/uploads/arena-43069768.jpg:128267": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.998
+  }
+ ],
+ "/uploads/arena-43238160.jpg:121899": [
+  {
+   "name": "white",
+   "hex": "#f5f5f2",
+   "weight": 0.903
+  },
+  {
+   "name": "gray",
+   "hex": "#adacaa",
+   "weight": 0.069
+  },
+  {
+   "name": "yellow",
+   "hex": "#f1e8b6",
+   "weight": 0.028
+  }
+ ],
+ "/uploads/arena-43241007.jpg:237700": [
+  {
+   "name": "white",
+   "hex": "#f8f9f9",
+   "weight": 0.707
+  },
+  {
+   "name": "blue",
+   "hex": "#b1e9e8",
+   "weight": 0.104
+  },
+  {
+   "name": "red",
+   "hex": "#f1b1b1",
+   "weight": 0.073
+  },
+  {
+   "name": "green",
+   "hex": "#b9f2d0",
+   "weight": 0.054
+  },
+  {
+   "name": "gray",
+   "hex": "#9fa0a5",
+   "weight": 0.051
+  }
+ ],
+ "/uploads/arena-43309903.jpg:32934": [
+  {
+   "name": "white",
+   "hex": "#fdfdfe",
+   "weight": 0.999
+  }
+ ],
+ "/uploads/arena-44269526.jpg:151001": [
+  {
+   "name": "white",
+   "hex": "#f9f9f8",
+   "weight": 0.988
+  }
+ ],
+ "/uploads/arena-44270593.jpg:141370": [
+  {
+   "name": "white",
+   "hex": "#f7f7f8",
+   "weight": 0.925
+  },
+  {
+   "name": "black",
+   "hex": "#282b30",
+   "weight": 0.041
+  },
+  {
+   "name": "gray",
+   "hex": "#818385",
+   "weight": 0.032
+  }
+ ],
+ "/uploads/arena-44270601.jpg:115307": [
+  {
+   "name": "white",
+   "hex": "#f8f8f6",
+   "weight": 0.995
+  }
+ ],
+ "/uploads/arena-44270625.jpg:85363": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.745
+  },
+  {
+   "name": "black",
+   "hex": "#1a1a1a",
+   "weight": 0.17
+  },
+  {
+   "name": "gray",
+   "hex": "#676765",
+   "weight": 0.058
+  },
+  {
+   "name": "blue",
+   "hex": "#518da4",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/arena-44282106.jpg:129725": [
+  {
+   "name": "white",
+   "hex": "#fdfdfd",
+   "weight": 0.843
+  },
+  {
+   "name": "black",
+   "hex": "#131315",
+   "weight": 0.096
+  },
+  {
+   "name": "gray",
+   "hex": "#b1b1b1",
+   "weight": 0.06
+  }
+ ],
+ "/uploads/arena-44391501.jpg:27013": [
+  {
+   "name": "red",
+   "hex": "#703342",
+   "weight": 0.974
+  },
+  {
+   "name": "pink",
+   "hex": "#702f45",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/arena-44684230.jpg:59612": [
+  {
+   "name": "black",
+   "hex": "#020201",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-44717243.jpg:89416": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.996
+  }
+ ],
+ "/uploads/arena-44741446.jpg:189373": [
+  {
+   "name": "white",
+   "hex": "#f4f3ef",
+   "weight": 0.99
+  }
+ ],
+ "/uploads/arena-44988724.jpg:98990": [
+  {
+   "name": "white",
+   "hex": "#f7f8f8",
+   "weight": 0.731
+  },
+  {
+   "name": "gray",
+   "hex": "#898c86",
+   "weight": 0.114
+  },
+  {
+   "name": "black",
+   "hex": "#131311",
+   "weight": 0.094
+  },
+  {
+   "name": "yellow",
+   "hex": "#e8b74d",
+   "weight": 0.03
+  },
+  {
+   "name": "blue",
+   "hex": "#788ea4",
+   "weight": 0.029
+  }
+ ],
+ "/uploads/arena-45027108.jpg:190665": [
+  {
+   "name": "white",
+   "hex": "#f4f2ef",
+   "weight": 0.99
+  }
+ ],
+ "/uploads/arena-45106407.jpg:205577": [
+  {
+   "name": "white",
+   "hex": "#f7f7f7",
+   "weight": 0.86
+  },
+  {
+   "name": "gray",
+   "hex": "#b1b1b1",
+   "weight": 0.128
+  },
+  {
+   "name": "black",
+   "hex": "#1a1818",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/arena-45121963.jpg:234135": [
+  {
+   "name": "white",
+   "hex": "#f6f7f7",
+   "weight": 0.741
+  },
+  {
+   "name": "blue",
+   "hex": "#3f46f3",
+   "weight": 0.25
+  }
+ ],
+ "/uploads/arena-45237238.jpg:145590": [
+  {
+   "name": "black",
+   "hex": "#0d0d0e",
+   "weight": 0.849
+  },
+  {
+   "name": "gray",
+   "hex": "#565e4c",
+   "weight": 0.062
+  },
+  {
+   "name": "brown",
+   "hex": "#775437",
+   "weight": 0.044
+  },
+  {
+   "name": "orange",
+   "hex": "#a87953",
+   "weight": 0.036
+  }
+ ],
+ "/uploads/arena-45312696.jpg:97531": [
+  {
+   "name": "white",
+   "hex": "#fdfdfd",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-45335051.jpg:271302": [
+  {
+   "name": "white",
+   "hex": "#f2f2f2",
+   "weight": 0.957
+  },
+  {
+   "name": "red",
+   "hex": "#de8576",
+   "weight": 0.041
+  }
+ ],
+ "/uploads/arena-45335727.jpg:108852": [
+  {
+   "name": "white",
+   "hex": "#fbfbfb",
+   "weight": 0.989
+  },
+  {
+   "name": "gray",
+   "hex": "#a1a1a1",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-45335784.jpg:5278": [
+  {
+   "name": "white",
+   "hex": "#fafbfa",
+   "weight": 0.908
+  },
+  {
+   "name": "gray",
+   "hex": "#afb7b6",
+   "weight": 0.047
+  },
+  {
+   "name": "green",
+   "hex": "#b3d28e",
+   "weight": 0.038
+  }
+ ],
+ "/uploads/arena-45649489.jpg:88161": [
+  {
+   "name": "white",
+   "hex": "#e8e8eb",
+   "weight": 0.48
+  },
+  {
+   "name": "gray",
+   "hex": "#9b909a",
+   "weight": 0.423
+  },
+  {
+   "name": "black",
+   "hex": "#1c1b28",
+   "weight": 0.044
+  },
+  {
+   "name": "blue",
+   "hex": "#5966a7",
+   "weight": 0.035
+  },
+  {
+   "name": "pink",
+   "hex": "#b795b1",
+   "weight": 0.018
+  }
+ ],
+ "/uploads/arena-45836602.jpg:33491": [
+  {
+   "name": "white",
+   "hex": "#fdfdfe",
+   "weight": 0.999
+  }
+ ],
+ "/uploads/arena-45869043.jpg:117851": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.884
+  },
+  {
+   "name": "orange",
+   "hex": "#ffae90",
+   "weight": 0.056
+  },
+  {
+   "name": "gray",
+   "hex": "#b3b3b3",
+   "weight": 0.035
+  },
+  {
+   "name": "red",
+   "hex": "#ff7659",
+   "weight": 0.026
+  }
+ ],
+ "/uploads/arena-45934494.jpg:278214": [
+  {
+   "name": "gray",
+   "hex": "#949190",
+   "weight": 0.495
+  },
+  {
+   "name": "red",
+   "hex": "#9c675f",
+   "weight": 0.15
+  },
+  {
+   "name": "black",
+   "hex": "#30291f",
+   "weight": 0.127
+  },
+  {
+   "name": "white",
+   "hex": "#dadad5",
+   "weight": 0.078
+  },
+  {
+   "name": "yellow",
+   "hex": "#d2d81e",
+   "weight": 0.066
+  },
+  {
+   "name": "orange",
+   "hex": "#ba8368",
+   "weight": 0.06
+  },
+  {
+   "name": "brown",
+   "hex": "#754731",
+   "weight": 0.016
+  }
+ ],
+ "/uploads/arena-45934495.jpg:218396": [
+  {
+   "name": "gray",
+   "hex": "#938e8c",
+   "weight": 0.44
+  },
+  {
+   "name": "white",
+   "hex": "#dbdad7",
+   "weight": 0.141
+  },
+  {
+   "name": "red",
+   "hex": "#97635c",
+   "weight": 0.132
+  },
+  {
+   "name": "black",
+   "hex": "#322c24",
+   "weight": 0.112
+  },
+  {
+   "name": "orange",
+   "hex": "#b67a66",
+   "weight": 0.076
+  },
+  {
+   "name": "yellow",
+   "hex": "#ced03b",
+   "weight": 0.058
+  },
+  {
+   "name": "brown",
+   "hex": "#7a4f34",
+   "weight": 0.038
+  }
+ ],
+ "/uploads/arena-46170739.jpg:12974": [
+  {
+   "name": "white",
+   "hex": "#e0e2de",
+   "weight": 0.71
+  },
+  {
+   "name": "gray",
+   "hex": "#b5b5b2",
+   "weight": 0.29
+  }
+ ],
+ "/uploads/arena-46540474.jpg:85982": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.96
+  },
+  {
+   "name": "gray",
+   "hex": "#9b9b9b",
+   "weight": 0.03
+  },
+  {
+   "name": "black",
+   "hex": "#030303",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-46540476.jpg:85982": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.96
+  },
+  {
+   "name": "gray",
+   "hex": "#9b9b9b",
+   "weight": 0.03
+  },
+  {
+   "name": "black",
+   "hex": "#030303",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-46593704.jpg:26176": [
+  {
+   "name": "black",
+   "hex": "#000000",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-46615448.jpg:247502": [
+  {
+   "name": "white",
+   "hex": "#f8f8f9",
+   "weight": 0.908
+  },
+  {
+   "name": "black",
+   "hex": "#292c30",
+   "weight": 0.04
+  },
+  {
+   "name": "gray",
+   "hex": "#838386",
+   "weight": 0.036
+  }
+ ],
+ "/uploads/arena-46617783.jpg:101978": [
+  {
+   "name": "white",
+   "hex": "#f3f4ee",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-46702181.jpg:104550": [
+  {
+   "name": "white",
+   "hex": "#e2e3e4",
+   "weight": 0.727
+  },
+  {
+   "name": "gray",
+   "hex": "#a9acae",
+   "weight": 0.239
+  },
+  {
+   "name": "black",
+   "hex": "#2a2a2f",
+   "weight": 0.02
+  },
+  {
+   "name": "yellow",
+   "hex": "#bcb27a",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-46916602.jpg:93165": [
+  {
+   "name": "white",
+   "hex": "#e4e1db",
+   "weight": 0.473
+  },
+  {
+   "name": "gray",
+   "hex": "#8e8d89",
+   "weight": 0.372
+  },
+  {
+   "name": "black",
+   "hex": "#1f1f1e",
+   "weight": 0.156
+  }
+ ],
+ "/uploads/arena-46916710.jpg:158382": [
+  {
+   "name": "white",
+   "hex": "#fbfafa",
+   "weight": 0.962
+  },
+  {
+   "name": "red",
+   "hex": "#de5e5f",
+   "weight": 0.035
+  }
+ ],
+ "/uploads/arena-46916718.jpg:190454": [
+  {
+   "name": "white",
+   "hex": "#faf8f8",
+   "weight": 0.859
+  },
+  {
+   "name": "gray",
+   "hex": "#aeaeae",
+   "weight": 0.106
+  },
+  {
+   "name": "red",
+   "hex": "#de5e5f",
+   "weight": 0.035
+  }
+ ],
+ "/uploads/arena-46916724.jpg:155162": [
+  {
+   "name": "white",
+   "hex": "#faf9f9",
+   "weight": 0.961
+  },
+  {
+   "name": "red",
+   "hex": "#dd5757",
+   "weight": 0.033
+  }
+ ],
+ "/uploads/arena-46916733.jpg:311369": [
+  {
+   "name": "white",
+   "hex": "#faf9f9",
+   "weight": 0.699
+  },
+  {
+   "name": "blue",
+   "hex": "#45829a",
+   "weight": 0.093
+  },
+  {
+   "name": "red",
+   "hex": "#ae4544",
+   "weight": 0.085
+  },
+  {
+   "name": "black",
+   "hex": "#1e1e20",
+   "weight": 0.065
+  },
+  {
+   "name": "gray",
+   "hex": "#67606a",
+   "weight": 0.041
+  }
+ ],
+ "/uploads/arena-47094871.jpg:94198": [
+  {
+   "name": "white",
+   "hex": "#fdfdfd",
+   "weight": 0.98
+  },
+  {
+   "name": "blue",
+   "hex": "#c4dbf7",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/arena-47094880.jpg:142054": [
+  {
+   "name": "white",
+   "hex": "#f8f8f8",
+   "weight": 0.969
+  },
+  {
+   "name": "gray",
+   "hex": "#a2a2a2",
+   "weight": 0.031
+  }
+ ],
+ "/uploads/arena-47317795.jpg:99493": [
+  {
+   "name": "white",
+   "hex": "#ececec",
+   "weight": 0.954
+  },
+  {
+   "name": "gray",
+   "hex": "#bebebe",
+   "weight": 0.046
+  }
+ ],
+ "/uploads/arena-47317968.jpg:218846": [
+  {
+   "name": "white",
+   "hex": "#f4f4f4",
+   "weight": 0.738
+  },
+  {
+   "name": "gray",
+   "hex": "#969696",
+   "weight": 0.124
+  },
+  {
+   "name": "black",
+   "hex": "#1e1e27",
+   "weight": 0.077
+  },
+  {
+   "name": "purple",
+   "hex": "#685383",
+   "weight": 0.026
+  },
+  {
+   "name": "brown",
+   "hex": "#604c34",
+   "weight": 0.016
+  },
+  {
+   "name": "orange",
+   "hex": "#9f8870",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-47399716.jpg:78590": [
+  {
+   "name": "black",
+   "hex": "#040404",
+   "weight": 0.699
+  },
+  {
+   "name": "white",
+   "hex": "#f7f7f7",
+   "weight": 0.195
+  },
+  {
+   "name": "gray",
+   "hex": "#868686",
+   "weight": 0.106
+  }
+ ],
+ "/uploads/arena-47399747.jpg:107630": [
+  {
+   "name": "black",
+   "hex": "#060303",
+   "weight": 0.565
+  },
+  {
+   "name": "red",
+   "hex": "#a92a1c",
+   "weight": 0.324
+  },
+  {
+   "name": "gray",
+   "hex": "#71706c",
+   "weight": 0.108
+  }
+ ],
+ "/uploads/arena-47406393.jpg:173522": [
+  {
+   "name": "yellow",
+   "hex": "#dfe0c1",
+   "weight": 0.66
+  },
+  {
+   "name": "gray",
+   "hex": "#c3c4aa",
+   "weight": 0.221
+  },
+  {
+   "name": "black",
+   "hex": "#222220",
+   "weight": 0.081
+  },
+  {
+   "name": "white",
+   "hex": "#dddec0",
+   "weight": 0.036
+  }
+ ],
+ "/uploads/arena-47406572.jpg:450239": [
+  {
+   "name": "white",
+   "hex": "#f3f2f2",
+   "weight": 0.925
+  },
+  {
+   "name": "gray",
+   "hex": "#b3b1b7",
+   "weight": 0.036
+  },
+  {
+   "name": "blue",
+   "hex": "#7e7fc7",
+   "weight": 0.031
+  }
+ ],
+ "/uploads/arena-47526311.jpg:116550": [
+  {
+   "name": "white",
+   "hex": "#f4eee7",
+   "weight": 0.867
+  },
+  {
+   "name": "red",
+   "hex": "#eba098",
+   "weight": 0.103
+  },
+  {
+   "name": "orange",
+   "hex": "#f0d5cb",
+   "weight": 0.016
+  },
+  {
+   "name": "gray",
+   "hex": "#b4b4b4",
+   "weight": 0.013
+  }
+ ],
+ "/uploads/arena-47526328.jpg:206191": [
+  {
+   "name": "white",
+   "hex": "#f1f1f1",
+   "weight": 0.47
+  },
+  {
+   "name": "gray",
+   "hex": "#8d8e8e",
+   "weight": 0.206
+  },
+  {
+   "name": "red",
+   "hex": "#d75350",
+   "weight": 0.186
+  },
+  {
+   "name": "black",
+   "hex": "#191516",
+   "weight": 0.088
+  },
+  {
+   "name": "blue",
+   "hex": "#8097a2",
+   "weight": 0.048
+  }
+ ],
+ "/uploads/arena-47526447.jpg:33750": [
+  {
+   "name": "white",
+   "hex": "#fefefe",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-47526457.jpg:32893": [
+  {
+   "name": "white",
+   "hex": "#fdfdfe",
+   "weight": 0.999
+  }
+ ],
+ "/uploads/arena-47736968.jpg:119433": [
+  {
+   "name": "black",
+   "hex": "#030303",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-47767015.jpg:111998": [
+  {
+   "name": "white",
+   "hex": "#fafafa",
+   "weight": 0.992
+  }
+ ],
+ "/uploads/arena-48181101.jpg:20931": [
+  {
+   "name": "black",
+   "hex": "#050505",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-48206625.jpg:76441": [
+  {
+   "name": "white",
+   "hex": "#f9f9f9",
+   "weight": 0.973
+  },
+  {
+   "name": "gray",
+   "hex": "#b3b4b3",
+   "weight": 0.024
+  }
+ ],
+ "/uploads/arena-49217720.jpg:23236": [
+  {
+   "name": "white",
+   "hex": "#cdcdcd",
+   "weight": 0.992
+  }
+ ],
+ "/uploads/arena-49274363.jpg:417912": [
+  {
+   "name": "white",
+   "hex": "#f9f0f5",
+   "weight": 0.963
+  },
+  {
+   "name": "pink",
+   "hex": "#f698c5",
+   "weight": 0.023
+  }
+ ],
+ "/uploads/arena-49298119.jpg:169943": [
+  {
+   "name": "white",
+   "hex": "#ebeae7",
+   "weight": 0.912
+  },
+  {
+   "name": "gray",
+   "hex": "#b2b0ae",
+   "weight": 0.076
+  }
+ ],
+ "/uploads/arena-49298133.jpg:121560": [
+  {
+   "name": "black",
+   "hex": "#131718",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-49298599.jpg:216204": [
+  {
+   "name": "white",
+   "hex": "#eeeeed",
+   "weight": 0.808
+  },
+  {
+   "name": "gray",
+   "hex": "#817e7b",
+   "weight": 0.152
+  },
+  {
+   "name": "orange",
+   "hex": "#d1c1b0",
+   "weight": 0.034
+  }
+ ],
+ "/uploads/arena-49406350.jpg:157957": [
+  {
+   "name": "white",
+   "hex": "#fbfbfb",
+   "weight": 0.988
+  },
+  {
+   "name": "gray",
+   "hex": "#9f9fa1",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-49458564.jpg:587842": [
+  {
+   "name": "gray",
+   "hex": "#7f817c",
+   "weight": 0.225
+  },
+  {
+   "name": "green",
+   "hex": "#568951",
+   "weight": 0.217
+  },
+  {
+   "name": "yellow",
+   "hex": "#ada44b",
+   "weight": 0.11
+  },
+  {
+   "name": "black",
+   "hex": "#322d25",
+   "weight": 0.105
+  },
+  {
+   "name": "brown",
+   "hex": "#6a4725",
+   "weight": 0.086
+  },
+  {
+   "name": "white",
+   "hex": "#e3e5e4",
+   "weight": 0.078
+  },
+  {
+   "name": "blue",
+   "hex": "#5d7b89",
+   "weight": 0.077
+  },
+  {
+   "name": "orange",
+   "hex": "#bf7840",
+   "weight": 0.076
+  },
+  {
+   "name": "red",
+   "hex": "#955452",
+   "weight": 0.026
+  }
+ ],
+ "/uploads/arena-49461837.jpg:110298": [
+  {
+   "name": "white",
+   "hex": "#fdfdfd",
+   "weight": 0.969
+  },
+  {
+   "name": "gray",
+   "hex": "#979799",
+   "weight": 0.024
+  }
+ ],
+ "/uploads/arena-49461879.jpg:125984": [
+  {
+   "name": "blue",
+   "hex": "#70a6c0",
+   "weight": 0.595
+  },
+  {
+   "name": "black",
+   "hex": "#010a18",
+   "weight": 0.342
+  },
+  {
+   "name": "gray",
+   "hex": "#b0b5b4",
+   "weight": 0.062
+  }
+ ],
+ "/uploads/arena-49595160.jpg:215479": [
+  {
+   "name": "white",
+   "hex": "#f8f8f9",
+   "weight": 0.747
+  },
+  {
+   "name": "red",
+   "hex": "#ea7a7b",
+   "weight": 0.161
+  },
+  {
+   "name": "blue",
+   "hex": "#323c59",
+   "weight": 0.066
+  },
+  {
+   "name": "gray",
+   "hex": "#9992a0",
+   "weight": 0.02
+  }
+ ],
+ "/uploads/arena-49595534.jpg:4089": [
+  {
+   "name": "green",
+   "hex": "#204634",
+   "weight": 0.945
+  },
+  {
+   "name": "gray",
+   "hex": "#4f6c5d",
+   "weight": 0.055
+  }
+ ],
+ "/uploads/arena-49608468.jpg:239495": [
+  {
+   "name": "black",
+   "hex": "#131213",
+   "weight": 0.612
+  },
+  {
+   "name": "blue",
+   "hex": "#4c519d",
+   "weight": 0.289
+  },
+  {
+   "name": "purple",
+   "hex": "#bfa6db",
+   "weight": 0.062
+  },
+  {
+   "name": "gray",
+   "hex": "#5b545c",
+   "weight": 0.024
+  }
+ ],
+ "/uploads/arena-49608469.jpg:97539": [
+  {
+   "name": "black",
+   "hex": "#141414",
+   "weight": 0.99
+  },
+  {
+   "name": "gray",
+   "hex": "#4c4c4c",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-49608481.jpg:127040": [
+  {
+   "name": "black",
+   "hex": "#0a0a0a",
+   "weight": 0.887
+  },
+  {
+   "name": "gray",
+   "hex": "#7a767b",
+   "weight": 0.046
+  },
+  {
+   "name": "red",
+   "hex": "#8c423a",
+   "weight": 0.03
+  },
+  {
+   "name": "blue",
+   "hex": "#437190",
+   "weight": 0.017
+  },
+  {
+   "name": "brown",
+   "hex": "#7f3a23",
+   "weight": 0.013
+  }
+ ],
+ "/uploads/arena-49608489.jpg:19735": [
+  {
+   "name": "black",
+   "hex": "#080808",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-49608492.jpg:333351": [
+  {
+   "name": "white",
+   "hex": "#f5f4f3",
+   "weight": 0.702
+  },
+  {
+   "name": "gray",
+   "hex": "#9ea09a",
+   "weight": 0.237
+  },
+  {
+   "name": "blue",
+   "hex": "#9caed5",
+   "weight": 0.041
+  },
+  {
+   "name": "orange",
+   "hex": "#d1c1aa",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/arena-49611409.jpg:346090": [
+  {
+   "name": "gray",
+   "hex": "#a1a19b",
+   "weight": 0.567
+  },
+  {
+   "name": "white",
+   "hex": "#e2e0d9",
+   "weight": 0.342
+  },
+  {
+   "name": "orange",
+   "hex": "#d1bfaa",
+   "weight": 0.031
+  },
+  {
+   "name": "yellow",
+   "hex": "#cac3a6",
+   "weight": 0.03
+  },
+  {
+   "name": "blue",
+   "hex": "#94b8c6",
+   "weight": 0.019
+  },
+  {
+   "name": "black",
+   "hex": "#383b3b",
+   "weight": 0.011
+  }
+ ],
+ "/uploads/arena-49865474.jpg:32190": [
+  {
+   "name": "white",
+   "hex": "#ffffff",
+   "weight": 0.896
+  },
+  {
+   "name": "black",
+   "hex": "#14181b",
+   "weight": 0.082
+  },
+  {
+   "name": "gray",
+   "hex": "#494c4e",
+   "weight": 0.022
+  }
+ ],
+ "/uploads/arena-49873696.jpg:145614": [
+  {
+   "name": "black",
+   "hex": "#141414",
+   "weight": 0.964
+  },
+  {
+   "name": "gray",
+   "hex": "#616161",
+   "weight": 0.034
+  }
+ ],
+ "/uploads/arena-49873699.jpg:101534": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.937
+  },
+  {
+   "name": "gray",
+   "hex": "#a3a3a3",
+   "weight": 0.061
+  }
+ ],
+ "/uploads/arena-49887304.jpg:161531": [
+  {
+   "name": "white",
+   "hex": "#f4f3f1",
+   "weight": 0.982
+  },
+  {
+   "name": "gray",
+   "hex": "#c0bfbd",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-50103568.jpg:175899": [
+  {
+   "name": "white",
+   "hex": "#faf9f9",
+   "weight": 0.845
+  },
+  {
+   "name": "gray",
+   "hex": "#9c9c9c",
+   "weight": 0.12
+  },
+  {
+   "name": "red",
+   "hex": "#dd5b5b",
+   "weight": 0.033
+  }
+ ],
+ "/uploads/arena-50190642.jpg:119378": [
+  {
+   "name": "pink",
+   "hex": "#ef58ef",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-50283638.jpg:92121": [
+  {
+   "name": "white",
+   "hex": "#f3f3f1",
+   "weight": 0.988
+  }
+ ],
+ "/uploads/arena-50366250.jpg:422672": [
+  {
+   "name": "white",
+   "hex": "#f3f2f1",
+   "weight": 0.388
+  },
+  {
+   "name": "gray",
+   "hex": "#938d89",
+   "weight": 0.286
+  },
+  {
+   "name": "orange",
+   "hex": "#c29b7f",
+   "weight": 0.103
+  },
+  {
+   "name": "black",
+   "hex": "#2b2c2e",
+   "weight": 0.061
+  },
+  {
+   "name": "red",
+   "hex": "#a36763",
+   "weight": 0.052
+  },
+  {
+   "name": "blue",
+   "hex": "#5c7e9d",
+   "weight": 0.036
+  },
+  {
+   "name": "yellow",
+   "hex": "#bfb076",
+   "weight": 0.031
+  },
+  {
+   "name": "pink",
+   "hex": "#a1748e",
+   "weight": 0.016
+  },
+  {
+   "name": "brown",
+   "hex": "#765239",
+   "weight": 0.015
+  },
+  {
+   "name": "green",
+   "hex": "#609a7a",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-50644693.jpg:74302": [
+  {
+   "name": "black",
+   "hex": "#161616",
+   "weight": 0.995
+  }
+ ],
+ "/uploads/arena-50644841.jpg:259149": [
+  {
+   "name": "black",
+   "hex": "#272727",
+   "weight": 0.384
+  },
+  {
+   "name": "white",
+   "hex": "#f5f5f5",
+   "weight": 0.361
+  },
+  {
+   "name": "gray",
+   "hex": "#686868",
+   "weight": 0.25
+  }
+ ],
+ "/uploads/arena-50673951.jpg:200372": [
+  {
+   "name": "white",
+   "hex": "#f9f9fa",
+   "weight": 0.847
+  },
+  {
+   "name": "blue",
+   "hex": "#90d4dd",
+   "weight": 0.119
+  },
+  {
+   "name": "gray",
+   "hex": "#9c9ca0",
+   "weight": 0.013
+  },
+  {
+   "name": "green",
+   "hex": "#78bb96",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-50685973.jpg:234472": [
+  {
+   "name": "black",
+   "hex": "#141518",
+   "weight": 0.868
+  },
+  {
+   "name": "blue",
+   "hex": "#345d92",
+   "weight": 0.072
+  },
+  {
+   "name": "gray",
+   "hex": "#565559",
+   "weight": 0.033
+  }
+ ],
+ "/uploads/arena-50715920.jpg:21533": [
+  {
+   "name": "black",
+   "hex": "#0a0e17",
+   "weight": 1
+  }
+ ],
+ "/uploads/arena-8814321.jpg:331939": [
+  {
+   "name": "white",
+   "hex": "#f3f2f2",
+   "weight": 0.778
+  },
+  {
+   "name": "gray",
+   "hex": "#a19f9f",
+   "weight": 0.1
+  },
+  {
+   "name": "red",
+   "hex": "#f99c91",
+   "weight": 0.072
+  },
+  {
+   "name": "black",
+   "hex": "#1b1b1b",
+   "weight": 0.044
+  }
+ ],
+ "/uploads/arena-8814338.jpg:290631": [
+  {
+   "name": "white",
+   "hex": "#f6f7f8",
+   "weight": 0.889
+  },
+  {
+   "name": "gray",
+   "hex": "#b9b9b9",
+   "weight": 0.099
+  },
+  {
+   "name": "pink",
+   "hex": "#f9b8d6",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/arena-8814354.jpg:204260": [
+  {
+   "name": "white",
+   "hex": "#f4f2ed",
+   "weight": 0.842
+  },
+  {
+   "name": "gray",
+   "hex": "#b0aca8",
+   "weight": 0.095
+  },
+  {
+   "name": "red",
+   "hex": "#d17272",
+   "weight": 0.063
+  }
+ ],
+ "/uploads/arena-8814358.jpg:87207": [
+  {
+   "name": "black",
+   "hex": "#040303",
+   "weight": 0.516
+  },
+  {
+   "name": "red",
+   "hex": "#d60712",
+   "weight": 0.215
+  },
+  {
+   "name": "purple",
+   "hex": "#691feb",
+   "weight": 0.121
+  },
+  {
+   "name": "yellow",
+   "hex": "#eadc05",
+   "weight": 0.116
+  },
+  {
+   "name": "orange",
+   "hex": "#e17926",
+   "weight": 0.015
+  }
+ ],
+ "/uploads/arena-8814394.jpg:163603": [
+  {
+   "name": "white",
+   "hex": "#ebe4e3",
+   "weight": 0.875
+  },
+  {
+   "name": "green",
+   "hex": "#778c51",
+   "weight": 0.064
+  },
+  {
+   "name": "gray",
+   "hex": "#b0aca8",
+   "weight": 0.035
+  },
+  {
+   "name": "black",
+   "hex": "#252b19",
+   "weight": 0.026
+  }
+ ],
+ "/uploads/arena-8814463.jpg:134274": [
+  {
+   "name": "white",
+   "hex": "#f1f1f1",
+   "weight": 0.948
+  },
+  {
+   "name": "gray",
+   "hex": "#b9b9b9",
+   "weight": 0.047
+  }
+ ],
+ "/uploads/astapable-about-hero.png:188967": [
+  {
+   "name": "white",
+   "hex": "#f7f7f7",
+   "weight": 0.904
+  },
+  {
+   "name": "gray",
+   "hex": "#aeafaf",
+   "weight": 0.094
+  }
+ ],
+ "/uploads/brain-tractography-technical-labels.jpg:221749": [
+  {
+   "name": "black",
+   "hex": "#050307",
+   "weight": 0.708
+  },
+  {
+   "name": "purple",
+   "hex": "#37186a",
+   "weight": 0.163
+  },
+  {
+   "name": "brown",
+   "hex": "#845725",
+   "weight": 0.042
+  },
+  {
+   "name": "pink",
+   "hex": "#672a57",
+   "weight": 0.041
+  },
+  {
+   "name": "red",
+   "hex": "#7b3d3e",
+   "weight": 0.016
+  },
+  {
+   "name": "yellow",
+   "hex": "#b3973d",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/bryan-couchman.jpg:240511": [
+  {
+   "name": "pink",
+   "hex": "#e9bceb",
+   "weight": 0.618
+  },
+  {
+   "name": "black",
+   "hex": "#242424",
+   "weight": 0.307
+  },
+  {
+   "name": "gray",
+   "hex": "#5c515c",
+   "weight": 0.058
+  },
+  {
+   "name": "purple",
+   "hex": "#cfade7",
+   "weight": 0.017
+  }
+ ],
+ "/uploads/connector-illustration.png:15048": [
+  {
+   "name": "white",
+   "hex": "#f7f7f7",
+   "weight": 0.793
+  },
+  {
+   "name": "orange",
+   "hex": "#df8e74",
+   "weight": 0.108
+  },
+  {
+   "name": "black",
+   "hex": "#141414",
+   "weight": 0.066
+  },
+  {
+   "name": "gray",
+   "hex": "#8a8b8b",
+   "weight": 0.033
+  }
+ ],
+ "/uploads/cyberdecks-3d-sketch-type.jpg:166222": [
+  {
+   "name": "white",
+   "hex": "#f5dee5",
+   "weight": 0.785
+  },
+  {
+   "name": "purple",
+   "hex": "#ccbde4",
+   "weight": 0.161
+  },
+  {
+   "name": "gray",
+   "hex": "#c9b6d1",
+   "weight": 0.033
+  },
+  {
+   "name": "blue",
+   "hex": "#aaa3e6",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/cyborg-earth.png:1643922": [
+  {
+   "name": "white",
+   "hex": "#e9eef4",
+   "weight": 0.869
+  },
+  {
+   "name": "gray",
+   "hex": "#b9c5c2",
+   "weight": 0.104
+  },
+  {
+   "name": "blue",
+   "hex": "#c4d6e5",
+   "weight": 0.025
+  }
+ ],
+ "/uploads/dara-miao.png:71366": [
+  {
+   "name": "white",
+   "hex": "#f4f2ec",
+   "weight": 0.903
+  },
+  {
+   "name": "blue",
+   "hex": "#a7c0d8",
+   "weight": 0.059
+  },
+  {
+   "name": "gray",
+   "hex": "#c9c6c0",
+   "weight": 0.029
+  }
+ ],
+ "/uploads/details-so-inspo.jpg:230733": [
+  {
+   "name": "white",
+   "hex": "#fbfbfa",
+   "weight": 0.763
+  },
+  {
+   "name": "brown",
+   "hex": "#673823",
+   "weight": 0.065
+  },
+  {
+   "name": "gray",
+   "hex": "#a69f9d",
+   "weight": 0.064
+  },
+  {
+   "name": "black",
+   "hex": "#301f15",
+   "weight": 0.047
+  },
+  {
+   "name": "orange",
+   "hex": "#bf9d85",
+   "weight": 0.036
+  },
+  {
+   "name": "red",
+   "hex": "#8f4e43",
+   "weight": 0.022
+  }
+ ],
+ "/uploads/dia-changelog-fonts.jpg:294859": [
+  {
+   "name": "white",
+   "hex": "#f0efec",
+   "weight": 0.557
+  },
+  {
+   "name": "black",
+   "hex": "#2e2e30",
+   "weight": 0.223
+  },
+  {
+   "name": "gray",
+   "hex": "#878686",
+   "weight": 0.219
+  }
+ ],
+ "/uploads/dia-shipped-by-signatures.jpg:263426": [
+  {
+   "name": "white",
+   "hex": "#f0efeb",
+   "weight": 0.988
+  },
+  {
+   "name": "gray",
+   "hex": "#c5c5c2",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/dominik-kandravy-hoy.jpg:45378": [
+  {
+   "name": "blue",
+   "hex": "#5b9fbf",
+   "weight": 0.599
+  },
+  {
+   "name": "green",
+   "hex": "#498648",
+   "weight": 0.329
+  },
+  {
+   "name": "gray",
+   "hex": "#899395",
+   "weight": 0.028
+  },
+  {
+   "name": "orange",
+   "hex": "#e09541",
+   "weight": 0.021
+  },
+  {
+   "name": "black",
+   "hex": "#0f3823",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/dot-send-animation-poster.jpg:24271": [
+  {
+   "name": "white",
+   "hex": "#fcfcfd",
+   "weight": 0.989
+  },
+  {
+   "name": "blue",
+   "hex": "#abbcd5",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/dreamcore-pastel-pool.jpg:67938": [
+  {
+   "name": "gray",
+   "hex": "#909a8a",
+   "weight": 0.593
+  },
+  {
+   "name": "orange",
+   "hex": "#a88e78",
+   "weight": 0.097
+  },
+  {
+   "name": "green",
+   "hex": "#7a9b89",
+   "weight": 0.085
+  },
+  {
+   "name": "red",
+   "hex": "#aa7975",
+   "weight": 0.073
+  },
+  {
+   "name": "blue",
+   "hex": "#85aba8",
+   "weight": 0.071
+  },
+  {
+   "name": "yellow",
+   "hex": "#938b71",
+   "weight": 0.035
+  },
+  {
+   "name": "white",
+   "hex": "#dfe6e0",
+   "weight": 0.021
+  },
+  {
+   "name": "brown",
+   "hex": "#775f49",
+   "weight": 0.017
+  }
+ ],
+ "/uploads/east-asian-graphics-archive.png:887683": [
+  {
+   "name": "pink",
+   "hex": "#e687b2",
+   "weight": 0.488
+  },
+  {
+   "name": "blue",
+   "hex": "#74b6dc",
+   "weight": 0.148
+  },
+  {
+   "name": "red",
+   "hex": "#de9092",
+   "weight": 0.121
+  },
+  {
+   "name": "orange",
+   "hex": "#e5b487",
+   "weight": 0.088
+  },
+  {
+   "name": "gray",
+   "hex": "#9c9699",
+   "weight": 0.061
+  },
+  {
+   "name": "white",
+   "hex": "#e5d8dd",
+   "weight": 0.026
+  },
+  {
+   "name": "yellow",
+   "hex": "#d4ba74",
+   "weight": 0.025
+  },
+  {
+   "name": "purple",
+   "hex": "#b8a4cd",
+   "weight": 0.018
+  },
+  {
+   "name": "black",
+   "hex": "#24372b",
+   "weight": 0.013
+  }
+ ],
+ "/uploads/erman-malak-mandragora.jpg:226225": [
+  {
+   "name": "white",
+   "hex": "#f0f1ec",
+   "weight": 0.858
+  },
+  {
+   "name": "gray",
+   "hex": "#939390",
+   "weight": 0.136
+  }
+ ],
+ "/uploads/flora-onboarding-glow.png:202707": [
+  {
+   "name": "black",
+   "hex": "#0e130f",
+   "weight": 0.716
+  },
+  {
+   "name": "green",
+   "hex": "#b4d3b5",
+   "weight": 0.121
+  },
+  {
+   "name": "white",
+   "hex": "#cfecd0",
+   "weight": 0.091
+  },
+  {
+   "name": "gray",
+   "hex": "#7b8d7b",
+   "weight": 0.07
+  }
+ ],
+ "/uploads/gonuova-posters-1.jpg:990781": [
+  {
+   "name": "gray",
+   "hex": "#999b9b",
+   "weight": 0.519
+  },
+  {
+   "name": "blue",
+   "hex": "#6e8ea2",
+   "weight": 0.311
+  },
+  {
+   "name": "orange",
+   "hex": "#dfbfa8",
+   "weight": 0.171
+  }
+ ],
+ "/uploads/heifetz-light-bow-1.jpg:75219": [
+  {
+   "name": "black",
+   "hex": "#2e2e2e",
+   "weight": 0.876
+  },
+  {
+   "name": "gray",
+   "hex": "#585858",
+   "weight": 0.124
+  }
+ ],
+ "/uploads/helix-mono.jpg:158468": [
+  {
+   "name": "white",
+   "hex": "#efeeea",
+   "weight": 0.966
+  },
+  {
+   "name": "gray",
+   "hex": "#8f8e8c",
+   "weight": 0.033
+  }
+ ],
+ "/uploads/heyclicky-footer.png:697672": [
+  {
+   "name": "white",
+   "hex": "#f3f3f3",
+   "weight": 0.657
+  },
+  {
+   "name": "gray",
+   "hex": "#8b9085",
+   "weight": 0.208
+  },
+  {
+   "name": "black",
+   "hex": "#2e2d29",
+   "weight": 0.041
+  },
+  {
+   "name": "green",
+   "hex": "#86a487",
+   "weight": 0.021
+  },
+  {
+   "name": "blue",
+   "hex": "#829caa",
+   "weight": 0.02
+  },
+  {
+   "name": "yellow",
+   "hex": "#a09661",
+   "weight": 0.02
+  },
+  {
+   "name": "brown",
+   "hex": "#705837",
+   "weight": 0.014
+  },
+  {
+   "name": "orange",
+   "hex": "#b29a81",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/katseye-logo-1.png:75983": [
+  {
+   "name": "black",
+   "hex": "#020101",
+   "weight": 0.978
+  },
+  {
+   "name": "gray",
+   "hex": "#5e5e5e",
+   "weight": 0.021
+  }
+ ],
+ "/uploads/keu-script-logo.jpg:195384": [
+  {
+   "name": "white",
+   "hex": "#faf9f9",
+   "weight": 0.587
+  },
+  {
+   "name": "black",
+   "hex": "#090907",
+   "weight": 0.19
+  },
+  {
+   "name": "gray",
+   "hex": "#959690",
+   "weight": 0.102
+  },
+  {
+   "name": "blue",
+   "hex": "#3a576c",
+   "weight": 0.06
+  },
+  {
+   "name": "red",
+   "hex": "#f3bcbc",
+   "weight": 0.03
+  },
+  {
+   "name": "brown",
+   "hex": "#5a4820",
+   "weight": 0.015
+  },
+  {
+   "name": "yellow",
+   "hex": "#716b4a",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/lic-dusk-sky.jpg:90301": [
+  {
+   "name": "gray",
+   "hex": "#a5a6aa",
+   "weight": 0.509
+  },
+  {
+   "name": "white",
+   "hex": "#d4d5d0",
+   "weight": 0.278
+  },
+  {
+   "name": "orange",
+   "hex": "#d7c2b4",
+   "weight": 0.166
+  },
+  {
+   "name": "blue",
+   "hex": "#6d7b90",
+   "weight": 0.033
+  }
+ ],
+ "/uploads/lilac-prism-1.jpg:218752": [
+  {
+   "name": "gray",
+   "hex": "#745e74",
+   "weight": 0.668
+  },
+  {
+   "name": "purple",
+   "hex": "#ad93ba",
+   "weight": 0.209
+  },
+  {
+   "name": "pink",
+   "hex": "#bb99ba",
+   "weight": 0.1
+  },
+  {
+   "name": "white",
+   "hex": "#ddc9e2",
+   "weight": 0.018
+  }
+ ],
+ "/uploads/luma-marketing-poster.jpg:116149": [
+  {
+   "name": "white",
+   "hex": "#f8f7f7",
+   "weight": 0.731
+  },
+  {
+   "name": "gray",
+   "hex": "#9fa19f",
+   "weight": 0.101
+  },
+  {
+   "name": "blue",
+   "hex": "#818fc8",
+   "weight": 0.038
+  },
+  {
+   "name": "red",
+   "hex": "#c88788",
+   "weight": 0.029
+  },
+  {
+   "name": "orange",
+   "hex": "#d0ae8f",
+   "weight": 0.028
+  },
+  {
+   "name": "green",
+   "hex": "#9ab278",
+   "weight": 0.023
+  },
+  {
+   "name": "pink",
+   "hex": "#c88fb2",
+   "weight": 0.018
+  },
+  {
+   "name": "yellow",
+   "hex": "#b9ae72",
+   "weight": 0.018
+  },
+  {
+   "name": "black",
+   "hex": "#1d2425",
+   "weight": 0.01
+  }
+ ],
+ "/uploads/madison-tomihiro-wordmark.jpg:25513": [
+  {
+   "name": "white",
+   "hex": "#f5f5f5",
+   "weight": 0.891
+  },
+  {
+   "name": "gray",
+   "hex": "#999999",
+   "weight": 0.083
+  },
+  {
+   "name": "black",
+   "hex": "#292929",
+   "weight": 0.026
+  }
+ ],
+ "/uploads/maringa-transparent-cassette.jpg:389218": [
+  {
+   "name": "black",
+   "hex": "#232323",
+   "weight": 0.732
+  },
+  {
+   "name": "gray",
+   "hex": "#67635e",
+   "weight": 0.23
+  },
+  {
+   "name": "brown",
+   "hex": "#6a462f",
+   "weight": 0.025
+  }
+ ],
+ "/uploads/melike-turgut-hero.png:176908": [
+  {
+   "name": "white",
+   "hex": "#e9ebe4",
+   "weight": 0.91
+  },
+  {
+   "name": "gray",
+   "hex": "#b2b4a3",
+   "weight": 0.044
+  }
+ ],
+ "/uploads/neilson-wired-glass-texture.jpg:195449": [
+  {
+   "name": "green",
+   "hex": "#607e4c",
+   "weight": 0.438
+  },
+  {
+   "name": "black",
+   "hex": "#171b19",
+   "weight": 0.407
+  },
+  {
+   "name": "gray",
+   "hex": "#8b9184",
+   "weight": 0.13
+  },
+  {
+   "name": "white",
+   "hex": "#dcd4d4",
+   "weight": 0.026
+  }
+ ],
+ "/uploads/nono-dos-a-dos-menu.jpg:111682": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.806
+  },
+  {
+   "name": "gray",
+   "hex": "#b0b1b2",
+   "weight": 0.108
+  },
+  {
+   "name": "green",
+   "hex": "#94d5af",
+   "weight": 0.03
+  },
+  {
+   "name": "pink",
+   "hex": "#e295c3",
+   "weight": 0.019
+  },
+  {
+   "name": "red",
+   "hex": "#db8585",
+   "weight": 0.019
+  }
+ ],
+ "/uploads/noware-puff-ct.jpg:224190": [
+  {
+   "name": "black",
+   "hex": "#1e1e1d",
+   "weight": 0.705
+  },
+  {
+   "name": "white",
+   "hex": "#ebeae6",
+   "weight": 0.112
+  },
+  {
+   "name": "gray",
+   "hex": "#848482",
+   "weight": 0.104
+  },
+  {
+   "name": "blue",
+   "hex": "#3f5689",
+   "weight": 0.055
+  },
+  {
+   "name": "green",
+   "hex": "#8ea047",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/paper-mono.jpg:326533": [
+  {
+   "name": "white",
+   "hex": "#f4f4f2",
+   "weight": 0.718
+  },
+  {
+   "name": "black",
+   "hex": "#363028",
+   "weight": 0.161
+  },
+  {
+   "name": "brown",
+   "hex": "#5d492f",
+   "weight": 0.072
+  },
+  {
+   "name": "gray",
+   "hex": "#6d6963",
+   "weight": 0.048
+  }
+ ],
+ "/uploads/plant-ueki-grid-type-3.jpg:146830": [
+  {
+   "name": "white",
+   "hex": "#e9e3d7",
+   "weight": 0.66
+  },
+  {
+   "name": "red",
+   "hex": "#d85f4f",
+   "weight": 0.109
+  },
+  {
+   "name": "blue",
+   "hex": "#5164be",
+   "weight": 0.076
+  },
+  {
+   "name": "gray",
+   "hex": "#c0b5c3",
+   "weight": 0.043
+  },
+  {
+   "name": "orange",
+   "hex": "#eab3a1",
+   "weight": 0.034
+  },
+  {
+   "name": "yellow",
+   "hex": "#faf1d8",
+   "weight": 0.029
+  },
+  {
+   "name": "pink",
+   "hex": "#996183",
+   "weight": 0.025
+  },
+  {
+   "name": "purple",
+   "hex": "#715898",
+   "weight": 0.023
+  }
+ ],
+ "/uploads/portfolios-here.jpg:108147": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.913
+  },
+  {
+   "name": "gray",
+   "hex": "#928f91",
+   "weight": 0.048
+  },
+  {
+   "name": "black",
+   "hex": "#0e0e10",
+   "weight": 0.03
+  }
+ ],
+ "/uploads/praveen-dither-1.jpg:270849": [
+  {
+   "name": "white",
+   "hex": "#fefeff",
+   "weight": 0.797
+  },
+  {
+   "name": "blue",
+   "hex": "#7b79d5",
+   "weight": 0.203
+  }
+ ],
+ "/uploads/praveen-dither-2-1.jpg:742481": [
+  {
+   "name": "white",
+   "hex": "#fdfdff",
+   "weight": 0.608
+  },
+  {
+   "name": "blue",
+   "hex": "#9fafff",
+   "weight": 0.392
+  }
+ ],
+ "/uploads/rava-labs-menu-blur.jpg:92558": [
+  {
+   "name": "white",
+   "hex": "#fdfefe",
+   "weight": 0.986
+  },
+  {
+   "name": "gray",
+   "hex": "#c8c8c8",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/rayna-lai-text-hover.jpg:37441": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.947
+  },
+  {
+   "name": "gray",
+   "hex": "#898889",
+   "weight": 0.027
+  },
+  {
+   "name": "black",
+   "hex": "#19191c",
+   "weight": 0.026
+  }
+ ],
+ "/uploads/second-brand-pastel-texture.jpg:126776": [
+  {
+   "name": "white",
+   "hex": "#fafafa",
+   "weight": 0.428
+  },
+  {
+   "name": "orange",
+   "hex": "#eec18e",
+   "weight": 0.228
+  },
+  {
+   "name": "yellow",
+   "hex": "#b69c36",
+   "weight": 0.153
+  },
+  {
+   "name": "blue",
+   "hex": "#4093e0",
+   "weight": 0.101
+  },
+  {
+   "name": "green",
+   "hex": "#8a984f",
+   "weight": 0.073
+  },
+  {
+   "name": "gray",
+   "hex": "#bbb7b5",
+   "weight": 0.017
+  }
+ ],
+ "/uploads/sy3-sleepwalker-china-tour.jpg:478909": [
+  {
+   "name": "white",
+   "hex": "#f9f6f5",
+   "weight": 0.508
+  },
+  {
+   "name": "pink",
+   "hex": "#cc7ea2",
+   "weight": 0.239
+  },
+  {
+   "name": "gray",
+   "hex": "#877b7f",
+   "weight": 0.195
+  },
+  {
+   "name": "black",
+   "hex": "#2c282e",
+   "weight": 0.029
+  },
+  {
+   "name": "red",
+   "hex": "#e0b5b7",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/tablepoet-mail-club.jpg:127527": [
+  {
+   "name": "white",
+   "hex": "#ecebe8",
+   "weight": 0.806
+  },
+  {
+   "name": "gray",
+   "hex": "#a19ba2",
+   "weight": 0.077
+  },
+  {
+   "name": "blue",
+   "hex": "#95aacb",
+   "weight": 0.053
+  },
+  {
+   "name": "green",
+   "hex": "#e2e9ad",
+   "weight": 0.028
+  },
+  {
+   "name": "yellow",
+   "hex": "#e0e4b4",
+   "weight": 0.016
+  },
+  {
+   "name": "red",
+   "hex": "#502e30",
+   "weight": 0.014
+  }
+ ],
+ "/uploads/terminal-sky.jpg:797996": [
+  {
+   "name": "gray",
+   "hex": "#97948d",
+   "weight": 0.412
+  },
+  {
+   "name": "blue",
+   "hex": "#406384",
+   "weight": 0.339
+  },
+  {
+   "name": "orange",
+   "hex": "#ccb292",
+   "weight": 0.142
+  },
+  {
+   "name": "black",
+   "hex": "#1f2129",
+   "weight": 0.097
+  }
+ ],
+ "/uploads/tethering-rope-script.jpg:107241": [
+  {
+   "name": "purple",
+   "hex": "#baa8ca",
+   "weight": 0.881
+  },
+  {
+   "name": "gray",
+   "hex": "#cbbad7",
+   "weight": 0.107
+  },
+  {
+   "name": "white",
+   "hex": "#d3c2df",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/tommy-trinh-visuals-sfx.jpg:70946": [
+  {
+   "name": "white",
+   "hex": "#e3e4df",
+   "weight": 0.855
+  },
+  {
+   "name": "gray",
+   "hex": "#bfc0bb",
+   "weight": 0.137
+  }
+ ],
+ "/uploads/tommy-trinh.jpg:214842": [
+  {
+   "name": "brown",
+   "hex": "#5b472b",
+   "weight": 0.773
+  },
+  {
+   "name": "orange",
+   "hex": "#b89d77",
+   "weight": 0.22
+  }
+ ],
+ "/uploads/valley-sans.jpg:287921": [
+  {
+   "name": "white",
+   "hex": "#f6f7f8",
+   "weight": 0.94
+  },
+  {
+   "name": "gray",
+   "hex": "#bbbbbb",
+   "weight": 0.048
+  },
+  {
+   "name": "blue",
+   "hex": "#8cb4e8",
+   "weight": 0.012
+  }
+ ],
+ "/uploads/viktor-portfolio-timeline.jpg:52093": [
+  {
+   "name": "white",
+   "hex": "#fefefe",
+   "weight": 0.947
+  },
+  {
+   "name": "black",
+   "hex": "#212326",
+   "weight": 0.033
+  },
+  {
+   "name": "gray",
+   "hex": "#868385",
+   "weight": 0.019
+  }
+ ],
+ "/uploads/voice-picker-buttery.png:362500": [
+  {
+   "name": "black",
+   "hex": "#191919",
+   "weight": 0.983
+  },
+  {
+   "name": "gray",
+   "hex": "#464646",
+   "weight": 0.017
+  }
+ ],
+ "/uploads/wood-concrete-texture-browser.jpg:90985": [
+  {
+   "name": "gray",
+   "hex": "#5b5d63",
+   "weight": 0.626
+  },
+  {
+   "name": "black",
+   "hex": "#161717",
+   "weight": 0.369
+  }
+ ],
+ "/uploads/yaro-glob-moodboard.jpg:118640": [
+  {
+   "name": "white",
+   "hex": "#e4e3e8",
+   "weight": 0.618
+  },
+  {
+   "name": "gray",
+   "hex": "#948e8b",
+   "weight": 0.172
+  },
+  {
+   "name": "orange",
+   "hex": "#b48e6e",
+   "weight": 0.094
+  },
+  {
+   "name": "brown",
+   "hex": "#6f482f",
+   "weight": 0.068
+  },
+  {
+   "name": "black",
+   "hex": "#1a140e",
+   "weight": 0.046
+  }
+ ],
+ "/uploads/yoon-bae-flow-stickers.jpg:482473": [
+  {
+   "name": "black",
+   "hex": "#323722",
+   "weight": 0.315
+  },
+  {
+   "name": "gray",
+   "hex": "#9d9e93",
+   "weight": 0.276
+  },
+  {
+   "name": "white",
+   "hex": "#dbded5",
+   "weight": 0.24
+  },
+  {
+   "name": "green",
+   "hex": "#3d4626",
+   "weight": 0.148
+  },
+  {
+   "name": "blue",
+   "hex": "#5e7194",
+   "weight": 0.018
+  }
+ ]
+}

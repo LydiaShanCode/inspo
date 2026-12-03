@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Search, X } from 'lucide-react';
 import { Category } from '@/lib/types';
+import { ViewSwitch } from '@/components/view-switch';
 
 interface CosmosHeaderProps {
   searchQuery: string;
@@ -32,8 +33,7 @@ export function CosmosHeader({ searchQuery, onSearch, selectedCategory, onCatego
             />
           </div>
 
-          {/* Keeps the search bar visually centred against the logo */}
-          <div className="hidden md:block w-[72px] shrink-0" aria-hidden="true" />
+          <ViewSwitch active="grid" />
         </div>
       </div>
     </header>

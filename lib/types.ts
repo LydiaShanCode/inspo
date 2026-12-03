@@ -21,6 +21,15 @@ export interface Entry {
   capturedDate: string;
   createdAt: string;
   updatedAt: string;
+  /** Colour buckets of the cover image, added by scripts/build-entries.mjs. */
+  palette?: PaletteSwatch[];
+}
+
+export interface PaletteSwatch {
+  name: string;
+  hex: string;
+  /** Share of the image's pixels, 0–1. */
+  weight: number;
 }
 
 export interface CreateEntryInput {
