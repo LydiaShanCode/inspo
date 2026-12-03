@@ -1,0 +1,28 @@
+{
+  "id": "entry_1796286360000_nithin-aruswamy",
+  "title": "Nithin Aruswamy: map-style personal site with Figma selection frames",
+  "type": "screenshot",
+  "images": [
+    "/uploads/nithin-aruswamy.jpg"
+  ],
+  "sourceUrl": "https://nithinaruswamy.com/",
+  "tags": [
+    "portfolio-site",
+    "portfolio",
+    "personal-site",
+    "map-header",
+    "coordinates",
+    "figma-frames",
+    "hover",
+    "loading-sequence",
+    "illustration",
+    "serif",
+    "easter-egg",
+    "eugene-trofimov-picks"
+  ],
+  "category": "UI",
+  "note": "Personal site with a map-style header and San Francisco coordinates. Borrows Figma's selection frames and spacing markers and brings them back on hover; a strong loading sequence; and a little interactive Golden Gate bridge with a horse you can jump around on. Homepage: big serif 'Hey, I'm Nithin.' with short bio links (Priceflag, Idler, a Private Garden). Thumbnail is the site's own share image (hand-drawn doodles over a typewriter wordmark), not a homepage screenshot. Via Eugene Trofimov's '6 portfolios that caught my eye in November' (LinkedIn, Dec 2026): https://www.linkedin.com/posts/etrofimov_design-productdesign-uxdesign-ugcPost-7533591443907604481-iRJX/",
+  "capturedDate": "2026-12-03T03:26:00-05:00",
+  "createdAt": "2026-12-03T03:26:00-05:00",
+  "updatedAt": "2026-12-03T03:26:00-05:00"
+}
