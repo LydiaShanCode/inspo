@@ -1,0 +1,28 @@
+{
+  "id": "entry_1796286363000_karthik-designs",
+  "title": "Karthik: minimal freelance product-design portfolio",
+  "type": "screenshot",
+  "images": [
+    "/uploads/karthik-designs.jpg"
+  ],
+  "sourceUrl": "https://karthikdesigns.co/",
+  "tags": [
+    "portfolio-site",
+    "portfolio",
+    "personal-site",
+    "minimal",
+    "text-chips",
+    "experience-timeline",
+    "live-clock",
+    "card-game",
+    "project-gallery",
+    "handwritten-logo",
+    "freelance",
+    "eugene-trofimov-picks"
+  ],
+  "category": "UI",
+  "note": "Freelance B2B SaaS product designer with an engineering background. Minimal from the first screen: text-led intro with changing inline chips (Framer, ChatGPT, Web apps, Motion), a full-bleed row of recent UI visuals, a clean project gallery, an experience timeline that builds as you scroll, a live local clock and a small card game. Thumbnail is the site's share image (handwritten 'Karthik' on a soft blue gradient), not a homepage screenshot. Via Eugene Trofimov's '6 portfolios that caught my eye in November' (LinkedIn, Dec 2026): https://www.linkedin.com/posts/etrofimov_design-productdesign-uxdesign-ugcPost-7533591443907604481-iRJX/",
+  "capturedDate": "2026-12-03T03:26:00-05:00",
+  "createdAt": "2026-12-03T03:26:00-05:00",
+  "updatedAt": "2026-12-03T03:26:00-05:00"
+}
