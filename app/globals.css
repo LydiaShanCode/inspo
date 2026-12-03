@@ -220,3 +220,21 @@
     animation: none;
   }
 }
+
+/* Fine film grain: tiled Perlin (fractal) noise from an SVG feTurbulence,
+   desaturated and laid over the background at low opacity. Sits on its own
+   layer so it stays put while the map pans/zooms underneath. */
+.grain-bg {
+  isolation: isolate;
+}
+.grain-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  background-size: 180px 180px;
+  opacity: 0.11;
+  mix-blend-mode: multiply;
+}

@@ -35,7 +35,7 @@ export default function MapPage() {
           </div>
         </div>
       </header>
-      <div className="flex-1 min-h-0 relative">
+      <div className="grain-bg flex-1 min-h-0 relative">
         {entries === null ? (
           <div className="h-full flex items-center justify-center text-sm text-neutral-400">Loading…</div>
         ) : (
