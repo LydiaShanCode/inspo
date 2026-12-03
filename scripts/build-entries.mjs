@@ -117,6 +117,41 @@ for (const e of entries) {
   const palette = await paletteFor(e.images?.[0]);
   if (palette) e.palette = palette;
 }
+// ---------------------------------------------------------------------------
+// Map thumbnails. The /map canvas shows every entry as a tiny tile, so each
+// local cover image gets a small WebP copy (320px wide) in public/thumbs. They
+// are regenerated only when missing or older than the source. Without sharp
+// (or for remote images) the map falls back to the full image.
+// ---------------------------------------------------------------------------
+const thumbsDir = path.join(process.cwd(), 'public', 'thumbs');
+fs.mkdirSync(thumbsDir, { recursive: true });
+
+async function thumbFor(imagePath) {
+  if (!sharp || !imagePath || !imagePath.startsWith('/')) return undefined;
+  const file = path.join(process.cwd(), 'public', imagePath);
+  if (!fs.existsSync(file)) return undefined;
+  const name = imagePath.replace(/^\/+/, '').replace(/[^a-zA-Z0-9._-]+/g, '_').replace(/\.[a-z0-9]+$/i, '') + '.webp';
+  const outFile = path.join(thumbsDir, name);
+  try {
+    if (!fs.existsSync(outFile) || fs.statSync(outFile).mtimeMs < fs.statSync(file).mtimeMs) {
+      await sharp(file, { animated: false })
+        .rotate()
+        .resize(320, 320, { fit: 'inside', withoutEnlargement: true })
+        .webp({ quality: 72 })
+        .toFile(outFile);
+    }
+    return `/thumbs/${name}`;
+  } catch (err) {
+    console.warn(`thumb failed for ${imagePath}: ${err.message}`);
+    return undefined;
+  }
+}
+
+for (const e of entries) {
+  const thumb = await thumbFor(e.images?.[0]);
+  if (thumb) e.thumb = thumb;
+}
+
 const sortedCache = Object.fromEntries(Object.entries(cache).sort(([a], [b]) => a.localeCompare(b)));
 fs.writeFileSync(cachePath, JSON.stringify(sortedCache, null, 1) + '\n');
 
