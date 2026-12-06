@@ -1,0 +1,30 @@
+{
+  "id": "entry_1796598540000_paradigm-homepage",
+  "title": "Paradigm homepage: live transformer-attention visualization as the hero",
+  "type": "screenshot",
+  "images": [
+    "/uploads/paradigm-homepage.jpg"
+  ],
+  "sourceUrl": "https://www.paradigm.xyz/",
+  "tags": [
+    "website",
+    "hero",
+    "generative-text",
+    "data-viz",
+    "attention",
+    "mono-type",
+    "serif-wordmark",
+    "minimal",
+    "white-space",
+    "speed-slider",
+    "bracket-ui",
+    "keyboard-shortcuts",
+    "vc",
+    "paradigm"
+  ],
+  "category": "UI",
+  "note": "Paradigm (frontier-tech investment firm) homepage. Almost all white: a centred serif wordmark, a [M] menu pill, and a hero that types transformer-flavoured prose token by token ('Atten'/'tion'), tiny attention weights under each fragment, a 'THINKING' column of candidate next tokens with probabilities, and a caret block. A 'Detailed / Realtime' speed slider reads '30x slowed down [1.7 t/sec]'; bracketed selectors [1]–[5] switch between hero visualizations (one is a WebGL network of nodes for crypto consensus); 'Find [F]' search pill. Menu opens over a blurred hero. Thumbnail is a live capture mid-animation, so most of the frame is still empty.",
+  "capturedDate": "2026-12-06T18:09:00-05:00",
+  "createdAt": "2026-12-06T18:09:00-05:00",
+  "updatedAt": "2026-12-06T18:09:00-05:00"
+}
