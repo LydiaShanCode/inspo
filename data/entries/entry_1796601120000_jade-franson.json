@@ -1,0 +1,30 @@
+{
+  "id": "entry_1796601120000_jade-franson",
+  "title": "Jade Franson: hand-drawn floral J on an ASCII letterpress column",
+  "type": "screenshot",
+  "images": [
+    "/uploads/jade-franson.jpg"
+  ],
+  "sourceUrl": "https://www.jadefranson.com/",
+  "tags": [
+    "portfolio-site",
+    "personal-site",
+    "monogram",
+    "illuminated-letter",
+    "drawing-animation",
+    "ascii",
+    "letterpress",
+    "mono-type",
+    "serif-body",
+    "dotted-leaders",
+    "cursor-trail",
+    "local-time",
+    "whitespace",
+    "perplexity"
+  ],
+  "category": "UI",
+  "note": "Jade Franson, product designer at Perplexity (SF). A tall, faint ASCII column of '+' marks traces a letterpress floral pattern down the middle, with an illuminated floral 'J' that draws itself in grainy pencil strokes (florals, then border, then the J) before ink blooms into colour. Mono nav with dotted leaders and indices (Experiments 01, Bookshelf 02, Contact 03); hover fills the row with a sky-blue band. Justified serif bio bottom right naming Annie Dillard, Kafka, Raymond Carver, Agnes Martin; live LOCAL TIME bottom left; a cursor trail with palette swatches (sky + citron + forest), shuffle and off toggles. Thumbnail shows the Bookshelf row hovered.",
+  "capturedDate": "2026-12-06T18:52:00-05:00",
+  "createdAt": "2026-12-06T18:52:00-05:00",
+  "updatedAt": "2026-12-06T18:52:00-05:00"
+}
