@@ -4048,6 +4048,13 @@
    "weight": 0.136
   }
  ],
+ "/uploads/fermah-brand-motion.jpg:285173": [
+  {
+   "name": "blue",
+   "hex": "#1a38d5",
+   "weight": 1
+  }
+ ],
  "/uploads/flora-onboarding-glow.png:202707": [
   {
    "name": "black",
@@ -4085,6 +4092,18 @@
    "name": "orange",
    "hex": "#dfbfa8",
    "weight": 0.171
+  }
+ ],
+ "/uploads/greg-skril.jpg:57806": [
+  {
+   "name": "white",
+   "hex": "#fdf5e9",
+   "weight": 0.981
+  },
+  {
+   "name": "blue",
+   "hex": "#90a1e8",
+   "weight": 0.019
   }
  ],
  "/uploads/heifetz-light-bow-1.jpg:75219": [
@@ -4151,6 +4170,23 @@
    "name": "orange",
    "hex": "#b29a81",
    "weight": 0.01
+  }
+ ],
+ "/uploads/karthik-designs.jpg:36720": [
+  {
+   "name": "white",
+   "hex": "#efeeec",
+   "weight": 0.677
+  },
+  {
+   "name": "blue",
+   "hex": "#bfcdf5",
+   "weight": 0.271
+  },
+  {
+   "name": "gray",
+   "hex": "#a7a7a5",
+   "weight": 0.052
   }
  ],
  "/uploads/katseye-logo-1.png:75983": [
@@ -4244,6 +4280,18 @@
    "name": "white",
    "hex": "#ddc9e2",
    "weight": 0.018
+  }
+ ],
+ "/uploads/long-wang-dog-mascot.jpg:87656": [
+  {
+   "name": "white",
+   "hex": "#fcfcfc",
+   "weight": 0.978
+  },
+  {
+   "name": "gray",
+   "hex": "#c1c1c1",
+   "weight": 0.022
   }
  ],
  "/uploads/luma-marketing-poster.jpg:116149": [
@@ -4361,6 +4409,38 @@
    "weight": 0.026
   }
  ],
+ "/uploads/nithin-aruswamy.jpg:108270": [
+  {
+   "name": "white",
+   "hex": "#f8f8f7",
+   "weight": 0.558
+  },
+  {
+   "name": "gray",
+   "hex": "#8a8a8a",
+   "weight": 0.247
+  },
+  {
+   "name": "black",
+   "hex": "#1f1f1f",
+   "weight": 0.107
+  },
+  {
+   "name": "red",
+   "hex": "#c27e71",
+   "weight": 0.041
+  },
+  {
+   "name": "blue",
+   "hex": "#91a1d7",
+   "weight": 0.026
+  },
+  {
+   "name": "yellow",
+   "hex": "#ead197",
+   "weight": 0.018
+  }
+ ],
  "/uploads/nono-dos-a-dos-menu.jpg:111682": [
   {
    "name": "white",
@@ -4435,6 +4515,20 @@
    "name": "gray",
    "hex": "#6d6963",
    "weight": 0.048
+  }
+ ],
+ "/uploads/paradigm-homepage.jpg:30710": [
+  {
+   "name": "white",
+   "hex": "#fefefe",
+   "weight": 0.997
+  }
+ ],
+ "/uploads/plage84-lissajous-dashboard.jpg:140474": [
+  {
+   "name": "yellow",
+   "hex": "#ebe7c3",
+   "weight": 0.999
   }
  ],
  "/uploads/plant-ueki-grid-type-3.jpg:146830": [
@@ -4549,6 +4643,50 @@
    "weight": 0.026
   }
  ],
+ "/uploads/rinat-seif-marking-sheet.jpg:126358": [
+  {
+   "name": "white",
+   "hex": "#e3dfda",
+   "weight": 0.984
+  },
+  {
+   "name": "red",
+   "hex": "#dca9a4",
+   "weight": 0.016
+  }
+ ],
+ "/uploads/sanrok-kacho-birds.jpg:355382": [
+  {
+   "name": "gray",
+   "hex": "#979583",
+   "weight": 0.581
+  },
+  {
+   "name": "white",
+   "hex": "#e7e4df",
+   "weight": 0.174
+  },
+  {
+   "name": "yellow",
+   "hex": "#928a6b",
+   "weight": 0.114
+  },
+  {
+   "name": "orange",
+   "hex": "#b2927b",
+   "weight": 0.089
+  },
+  {
+   "name": "brown",
+   "hex": "#82583d",
+   "weight": 0.026
+  },
+  {
+   "name": "green",
+   "hex": "#636d4b",
+   "weight": 0.016
+  }
+ ],
  "/uploads/second-brand-pastel-texture.jpg:126776": [
   {
    "name": "white",
@@ -4579,6 +4717,18 @@
    "name": "gray",
    "hex": "#bbb7b5",
    "weight": 0.017
+  }
+ ],
+ "/uploads/sofiia-matsiutsia.jpg:82596": [
+  {
+   "name": "white",
+   "hex": "#ebeef0",
+   "weight": 0.965
+  },
+  {
+   "name": "gray",
+   "hex": "#c7c8c7",
+   "weight": 0.028
   }
  ],
  "/uploads/sy3-sleepwalker-china-tour.jpg:478909": [

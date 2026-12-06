@@ -23,6 +23,8 @@ export interface Entry {
   updatedAt: string;
   /** Colour buckets of the cover image, added by scripts/build-entries.mjs. */
   palette?: PaletteSwatch[];
+  /** Small WebP of the cover, added by scripts/build-entries.mjs. */
+  thumb?: string;
 }
 
 export interface PaletteSwatch {

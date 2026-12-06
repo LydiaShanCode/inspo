@@ -1,10 +1,10 @@
 'use client';
 
 import Link from 'next/link';
-import { LayoutGrid, Network } from 'lucide-react';
+import { Boxes, LayoutGrid, Network } from 'lucide-react';
 
-export function ViewSwitch({ active }: { active: 'grid' | 'map' }) {
-  const item = (view: 'grid' | 'map', href: string, label: string, Icon: typeof LayoutGrid) => (
+export function ViewSwitch({ active }: { active: 'grid' | 'map' | 'canvas' }) {
+  const item = (view: 'grid' | 'map' | 'canvas', href: string, label: string, Icon: typeof LayoutGrid) => (
     <Link
       href={href}
       aria-label={label}
@@ -21,6 +21,7 @@ export function ViewSwitch({ active }: { active: 'grid' | 'map' }) {
     <div className="flex items-center gap-0.5 rounded-full bg-neutral-100 p-0.5 shrink-0">
       {item('grid', '/', 'Grid view', LayoutGrid)}
       {item('map', '/map', 'Mind map view', Network)}
+      {item('canvas', '/canvas', 'Canvas view', Boxes)}
     </div>
   );
 }
