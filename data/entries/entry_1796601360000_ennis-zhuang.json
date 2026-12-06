@@ -1,0 +1,30 @@
+{
+  "id": "entry_1796601360000_ennis-zhuang",
+  "title": "Ennis Zhuang: particle Z homepage with a Christmas Mode",
+  "type": "screenshot",
+  "images": [
+    "/uploads/ennis-zhuang.jpg"
+  ],
+  "sourceUrl": "https://ennisz.com/",
+  "tags": [
+    "portfolio-site",
+    "personal-site",
+    "design-engineer",
+    "particles",
+    "webgl",
+    "dark-mode",
+    "corner-anchored-type",
+    "edge-nav",
+    "seasonal-mode",
+    "easter-egg",
+    "music",
+    "marquee",
+    "bilingual",
+    "tiktok"
+  ],
+  "category": "UI",
+  "note": "Ennis Zhuang, design engineer at TikTok (ex-Tencent, SoFiiT). Near-black, type-only frame anchored to the corners: name, role and LinkedIn/X top left; location and 'Currently moving pixels at TikTok' top right; tagline 'Design systems at scale, crafted to the pixel, tuned to the millisecond, built in code.' bottom right; light/dark Mode switch bottom left; thin hand-drawn down arrow bottom centre. A field of white particles forms a big 'Z' in the middle over a starfield. Tiny left-edge nav (Home, Work, Christmas) with an active dot. Clicking 'Chrıstmas' (dotless i with a little ornament) swaps in place to Christmas Mode: 'One more thing. It's December.', the nav item turns into a red/gold pill, music starts with a pause control, an 'Enjoy the vibe' marquee runs top right, and a 中文 language toggle appears. Thumbnail is the site's own share image (live browser captures rendered blank black).",
+  "capturedDate": "2026-12-06T18:56:00-05:00",
+  "createdAt": "2026-12-06T18:56:00-05:00",
+  "updatedAt": "2026-12-06T18:56:00-05:00"
+}
