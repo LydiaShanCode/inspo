@@ -1,0 +1,26 @@
+{
+  "id": "entry_1796761440000_taste-labs",
+  "title": "Taste Labs: dark site with a rotating 3D carousel of design tiles",
+  "type": "screenshot",
+  "images": [
+    "/uploads/taste-labs.jpg"
+  ],
+  "sourceUrl": "https://tastelabs.com/",
+  "tags": [
+    "dark-mode",
+    "3d-carousel",
+    "scroll-driven",
+    "hero",
+    "monospace-labels",
+    "neo-grotesque",
+    "swipe-cards",
+    "ai",
+    "landing-page",
+    "negative-space"
+  ],
+  "category": "UI",
+  "note": "Taste Labs, 'the taste infra layer for AI' (mission: ending AI slop). Near-black page; hero is a curved 3D ring of rounded design tiles (posters, type specimens, app screens in acid yellow, orange-red, cobalt) that turns as you scroll, with the focused tile in a white octagonal badge and a tiny mono counter above. Headline 'Decoding subjective domains / the Taste infra layer for AI' in light sentence-case grotesque, outlined mono 'Get in touch' pill. Next panel is one centred three-line statement in empty black. Footer has a 'Drag a tile / Swipe Yes Or No.' card-swipe deck.",
+  "capturedDate": "Tue 2026-12-08 3:23 PM EST (UTC-05:00)",
+  "createdAt": "Tue 2026-12-08 3:23 PM EST (UTC-05:00)",
+  "updatedAt": "Tue 2026-12-08 3:23 PM EST (UTC-05:00)"
+}
