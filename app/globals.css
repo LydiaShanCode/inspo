@@ -45,35 +45,31 @@
   }
 }
 
-/* Cosmos-style masonry grid */
+/* Cosmos-style masonry grid: JS-built columns so order runs left to right */
 .masonry-grid {
   --masonry-gap: 1rem;
-  column-count: 2;
-  column-gap: var(--masonry-gap);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--masonry-gap);
 }
 
-.masonry-grid > * {
-  break-inside: avoid;
-  margin-bottom: var(--masonry-gap);
+.masonry-col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--masonry-gap);
 }
 
 @media (min-width: 640px) {
   .masonry-grid {
     --masonry-gap: 1.125rem;
-    column-count: 3;
   }
 }
 
 @media (min-width: 1024px) {
   .masonry-grid {
     --masonry-gap: 1.25rem;
-    column-count: 4;
-  }
-}
-
-@media (min-width: 1536px) {
-  .masonry-grid {
-    column-count: 5;
   }
 }
 
