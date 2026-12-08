@@ -1,0 +1,28 @@
+{
+  "id": "entry_1796713800000_minidisc-omamori-prompt",
+  "title": "Prompt: turn a concept illustration into a 3D art presentation (MiniDisc Omamori)",
+  "type": "screenshot",
+  "images": [
+    "/uploads/minidisc-omamori-prompt.jpg"
+  ],
+  "sourceUrl": "https://x.com/thebuggeddev/status/2129809987283345723",
+  "tags": [
+    "prompt",
+    "ai-prompt",
+    "claude",
+    "3d",
+    "three-js",
+    "illustration-to-3d",
+    "art-presentation",
+    "omamori",
+    "minidisc",
+    "colourways",
+    "cel-shading",
+    "japanese"
+  ],
+  "category": "writing",
+  "note": "@thebuggeddev (The Bugged Dev), Dec 7 2026, explaining how the MiniDisc Omamori 3D study was made: he found the concept art on Pinterest and gave it to Claude to turn into 3D, add animations and present on a website. Prompt, verbatim: \"Create the attached card in 3D, along with multiple thematic variations featuring unique animations and visual effects. Work on UI to properly showcase the artwork, making the entire experience feel like a proper art presentation.\" Image is the concept art attached to the post (a MiniDisc worn as an omamori charm, red bow knot, 他力本願 on a dot-matrix display); he credits it to pixiv artwork 93442338 (https://www.pixiv.net/en/artworks/93442338), artist not named in the post. The resulting site has six colourways, drag-to-turn, flip, and Disc / Notes / Tour / Layers views, built in three.js with cel shading and ink outlines.",
+  "capturedDate": "2026-12-08T02:10:00-05:00",
+  "createdAt": "2026-12-08T02:10:00-05:00",
+  "updatedAt": "2026-12-08T02:10:00-05:00"
+}
