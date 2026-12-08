@@ -4,6 +4,7 @@ import { useState, useEffect, useMemo } from 'react';
 import { Entry, Category } from '@/lib/types';
 import { EntryCard } from '@/components/entry-card';
 import { CosmosHeader } from '@/components/cosmos-header';
+import { Masonry } from '@/components/masonry';
 
 export default function HomePage() {
   const [entries, setEntries] = useState<Entry[]>([]);
@@ -92,11 +93,11 @@ export default function HomePage() {
             <div className="mb-5 text-sm text-muted-foreground">
               {filteredEntries.length} {filteredEntries.length === 1 ? 'entry' : 'entries'}
             </div>
-            <div className="masonry-grid">
+            <Masonry>
               {filteredEntries.map((entry) => (
                 <EntryCard key={entry.id} entry={entry} />
               ))}
-            </div>
+            </Masonry>
           </>
         )}
       </main>
