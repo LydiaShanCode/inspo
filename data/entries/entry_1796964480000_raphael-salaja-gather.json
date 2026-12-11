@@ -1,0 +1,25 @@
+{
+  "id": "entry_1796964480000_raphael-salaja-gather",
+  "title": "Raphael Salaja: /gather skill, all your references on one board",
+  "type": "link",
+  "images": [
+    "/uploads/raphael-salaja-gather.jpg",
+    "/uploads/raphael-salaja-gather-board-raksha.jpg"
+  ],
+  "sourceUrl": "https://www.raphaelsalaja.com/skills",
+  "tags": [
+    "agent-skills",
+    "claude",
+    "ai-tools",
+    "research",
+    "moodboard",
+    "reference-board",
+    "design-engineering",
+    "workflow"
+  ],
+  "category": "UI",
+  "note": "Raphael Salaja's (design engineer at Warp) /gather agent skill: before a design is built, it searches your own saves and the sites you pick (Mobbin, Cosmos, Pond and more) in parallel and puts at least 20 references on one linked board, each noting the part to take. Install: npx skills add raphaelsalaja/skills (source github.com/raphaelsalaja/skills). Second image: Raksha's /gather board of fintech screens from the thread. Found via Raksha T's (@rakshaa_t) thread on AI methods for UI + motion (https://x.com/rakshaa_t/status/2130651359540293900, Wed 2026-12-09), where she uses it to put all her references on one board.",
+  "capturedDate": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)",
+  "createdAt": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)",
+  "updatedAt": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)"
+}
