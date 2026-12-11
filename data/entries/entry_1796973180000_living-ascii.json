@@ -1,0 +1,30 @@
+{
+  "id": "entry_1796973180000_living-ascii",
+  "title": "living-ascii: a still image turned into a swaying ASCII grass field (three.js shaders)",
+  "type": "link",
+  "images": [
+    "/uploads/living-ascii-grass.jpg"
+  ],
+  "sourceUrl": "https://x.com/aiiii498/status/2130876183000883370",
+  "tags": [
+    "ascii",
+    "creative-coding",
+    "three-js",
+    "shaders",
+    "webgl",
+    "generative",
+    "grass",
+    "wind",
+    "nature",
+    "landscape",
+    "open-source",
+    "loop",
+    "pretty-visuals",
+    "project-idea"
+  ],
+  "category": "motion",
+  "note": "Shared by Yarry (@aiiii498, Thu 2026-12-10). Open-source project living-ascii (github.com/yusen-dev/living-ascii) uses three.js custom shaders to turn a still image into hundreds of thousands of strands swaying in the wind; each ASCII glyph rotates in real time with its blade's direction. From afar it reads as a sea of grass in the wind; up close it's all flowing characters. Contrast (per the post): most ASCII filters just force the frame into a stiff character grid that turns to noise when it moves.\n\nLydia's idea (Fri 2026-12-11): turn a situationship text thread and its messages into something beautiful, a moving ASCII-art landscape where the words are the grass.\n\nThumbnail is the X video's own cover (9 tiles); mp4 saved at /uploads/living-ascii-grass.mp4. Repo: https://github.com/yusen-dev/living-ascii",
+  "capturedDate": "Fri 2026-12-11 2:13 AM EST (UTC-05:00)",
+  "createdAt": "Fri 2026-12-11 2:13 AM EST (UTC-05:00)",
+  "updatedAt": "Fri 2026-12-11 2:13 AM EST (UTC-05:00)"
+}
