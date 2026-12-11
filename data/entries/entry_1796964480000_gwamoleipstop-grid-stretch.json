@@ -1,0 +1,30 @@
+{
+  "id": "entry_1796964480000_gwamoleipstop-grid-stretch",
+  "title": "Image grid stretch tool: photos sliced, stretched and re-assembled with word labels",
+  "type": "link",
+  "images": [
+    "/uploads/gwamoleipstop-grid-stretch-deer.jpg",
+    "/uploads/gwamoleipstop-grid-stretch-fire.jpg",
+    "/uploads/gwamoleipstop-grid-stretch-tool.jpg"
+  ],
+  "sourceUrl": "https://x.com/gwamoleipstop/status/2130866179321585677",
+  "tags": [
+    "creative-coding",
+    "generative",
+    "glitch",
+    "pixel-stretch",
+    "grid",
+    "slit-scan",
+    "typography",
+    "labels",
+    "monospace",
+    "tool",
+    "sliders",
+    "pretty-visuals"
+  ],
+  "category": "motion",
+  "note": "Shared by @gwamoleipstop (Thu 2026-12-10). A Chinese web tool ('图片网格拉伸工具', image grid stretch tool) that doesn't just glitch an image: it splits it into sections, stretches and rearranges them, then reassembles, with AI word labels (ALGORITHMIC, SUBDIVISION, ACROSS...) scattered in mono type. Moving the sliders (grid density, stretch strength, horizontal/vertical balance) gives the same image a totally different structure and rhythm. Their take: code as one more design tool for experimenting with form. Images: deer and bonfire outputs, then the tool UI (video cover); mp4 saved at /uploads/gwamoleipstop-grid-stretch.mp4.",
+  "capturedDate": "Thu 2026-12-10 11:47 PM EST (UTC-05:00)",
+  "createdAt": "Thu 2026-12-10 11:47 PM EST (UTC-05:00)",
+  "updatedAt": "Thu 2026-12-10 11:47 PM EST (UTC-05:00)"
+}
