@@ -1,0 +1,27 @@
+{
+  "id": "entry_1796964360000_screensdesign",
+  "title": "ScreensDesign: app design library + AI screen generator",
+  "type": "link",
+  "images": [
+    "/uploads/screensdesign-home.jpg"
+  ],
+  "sourceUrl": "https://screensdesign.com",
+  "tags": [
+    "reference-library",
+    "mobile",
+    "ios",
+    "app-screens",
+    "onboarding",
+    "paywalls",
+    "flows",
+    "screen-recordings",
+    "mcp",
+    "ai-tools",
+    "research"
+  ],
+  "category": "UI",
+  "note": "ScreensDesign: full recordings of ~3,000 top-chart iOS apps, first screen to after the purchase, every screen tagged (onboarding, paywalls, pricing, retention) with revenue and download estimates. Searchable by you or by an AI agent via MCP; also generates app screens. Found via Raksha T's (@rakshaa_t) thread on AI methods for UI + motion (https://x.com/rakshaa_t/status/2130651359540293900, Wed 2026-12-09), where she lists it among the research plugins she uses with Claude.",
+  "capturedDate": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)",
+  "createdAt": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)",
+  "updatedAt": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)"
+}

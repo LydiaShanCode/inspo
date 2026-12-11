@@ -1,0 +1,26 @@
+{
+  "id": "entry_1796964420000_marked-dev",
+  "title": "Marked.dev: your saved refs, readable by your coding agent",
+  "type": "link",
+  "images": [
+    "/uploads/marked-dev.jpg"
+  ],
+  "sourceUrl": "https://marked.dev",
+  "tags": [
+    "reference-library",
+    "bookmarking",
+    "motion",
+    "interaction",
+    "hover",
+    "scroll",
+    "mcp",
+    "ai-tools",
+    "research",
+    "collections"
+  ],
+  "category": "UI",
+  "note": "Marked.dev (by the design team at Eno): save interfaces, interactions and motion from X, Pinterest and the web into private collections, browse by what moves (hover, scroll, drag, menus, panels), every ref credited to its maker. Claude Code, Codex and Cursor read your collections over MCP and build in your taste. Thumbnail is the site's own share image (live capture rendered black). Found via Raksha T's (@rakshaa_t) thread on AI methods for UI + motion (https://x.com/rakshaa_t/status/2130651359540293900, Wed 2026-12-09), where she lists it among the research plugins she uses with Claude.",
+  "capturedDate": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)",
+  "createdAt": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)",
+  "updatedAt": "Thu 2026-12-10 11:46 PM EST (UTC-05:00)"
+}
